@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Índice de Humor Social Argentino (IHSA)",
-    "updated_at": "2026-11-29T04:52:15.512769",
+    "updated_at": "2026-11-29T17:10:09.392487",
     "latest_date": "2026-11-29",
     "total_days": 107,
     "sources_count": 14
@@ -247,48 +247,59 @@
   "snapshots": {
     "2026-11-29": {
       "date": "2026-11-29",
-      "ihsa_score": -7.5,
-      "ihsa_category": "Levemente Negativo / Preocupación",
-      "optimismo": -2.91,
-      "calma": -0.16,
-      "confianza": -2.38,
-      "alegria": 3.21,
-      "summary": "El Humor Social del día se ubica en -7.5 pts (Levemente Negativo / Preocupación). Ejes promedio: Optimismo -2.9, Calma -0.2, Confianza -2.4, Alegría +3.2.",
+      "ihsa_score": -4.7,
+      "ihsa_category": "Neutro / Equilibrio",
+      "optimismo": -2.33,
+      "calma": -0.62,
+      "confianza": -2.57,
+      "alegria": 5.49,
+      "summary": "El Humor Social del día se ubica en -4.7 pts (Neutro / Equilibrio). Ejes promedio: Optimismo -2.3, Calma -0.6, Confianza -2.6, Alegría +5.5.",
       "top_trends_x": [
-        "Montiel",
-        "Driussi",
-        "Otamendi",
-        "Almada",
-        "Espíndola",
-        "Ponzio",
-        "Vélez",
-        "Damon",
-        "Monumental",
-        "Galván"
+        "Arsenal",
+        "Alpine",
+        "Franco",
+        "Donnarumma",
+        "Gyokeres",
+        "Russell",
+        "Manchester City",
+        "Timber",
+        "Antonelli",
+        "Premier"
       ],
       "top_trends_google": [
-        "plantium s.a.",
-        "ministro de economía",
-        "radio",
-        "clasificación f1",
-        "loto plus",
-        "los angeles",
-        "ferrocarril",
-        "terremoto",
-        "américa - monterrey"
+        "cerro - guaraní",
+        "como fc",
+        "agustín canapino",
+        "los ronisch",
+        "lyon - mónaco",
+        "pp españa",
+        "china suárez",
+        "miniserie",
+        "el secuestro de toos van der valk"
       ],
-      "created_at": "2026-11-29 07:52:14",
-      "editorial_divergence": 25.4,
-      "decompression_buffer": 5.9,
-      "icb": -38.5,
-      "igi": -11.3,
-      "icps": -7.8,
-      "stress": 23.0,
+      "created_at": "2026-11-29 20:10:08",
+      "editorial_divergence": 7.8,
+      "decompression_buffer": 7.9,
+      "icb": -27.9,
+      "igi": -17.6,
+      "icps": 1.0,
+      "stress": 14.9,
       "stress_category": "Calma Cívica / Distensión",
       "stress_badge": "🟢 Distensión",
       "stress_color": "emerald",
-      "covers": [],
-      "report_md": "# 🇦🇷 Boletín Ejecutivo de Humor Social — 2026-11-29\n\n**Índice IHSA Consolidado:** **`-7.5 / 100`**  \n**Diagnóstico:** **Levemente Negativo / Preocupación**  \n**Variación 24h:** -6.8 pts respecto a ayer (-0.7 pts)  \n\n\n### 📊 Ejes Emocionales del Día (Escala -10 a +10)\n- **🌱 Optimismo vs. Pesimismo:** `-2.9`\n- **🕊️ Calma vs. Conflicto / Bronca:** `-0.2`\n- **⚓ Confianza vs. Incertidumbre:** `-2.4`\n- **☀️ Alegría vs. Tristeza / Duelo:** `+3.2`\n\n### 🔬 Indicadores Avanzados y Metodología Internacional\n- **⚡ Brecha de Polarización Editorial (\"Brecha de Grieta\"):** `25.4 pts` — *(Banda de convergencia normal)*\n- **🏎️ Amortiguador Deportivo Patriótico (Decompression Buffer):** `+5.0 pts` *(Alivio emocional provisto por hitos patrios frente a la tensión socioeconómica)*\n\n### 💡 Diagnóstico y Síntesis Analítica\nEl Humor Social del día se ubica en -7.5 pts (Levemente Negativo / Preocupación). Ejes promedio: Optimismo -2.9, Calma -0.2, Confianza -2.4, Alegría +3.2.\n\n### 📰 Matriz Comparativa de Medios Monitoreados\n| Medio | Enfoque | Score IHSA | Principal Foco Positivo | Principal Foco de Tensión |\n| :--- | :--- | :---: | :--- | :--- |\n| **Página/12** | `political_left` | **+36.9** | Si te he visto no me acuerdo | Sin focos destacados |\n| **TN (Todo Noticias)** | `general` | **+13.2** | Sin focos destacados | Sin focos destacados |\n| **Clarín** | `general` | **+10.9** | Suspensión de las PASO: el PJ prepara su terc | Sin focos destacados |\n| **Infobae** | `general` | **+8.1** | Gobierno seguirá desmontando esquemas de segu | Sin focos destacados |\n| **C5N** | `political_opposition` | **+6.3** | Nancy Pazos fulminó a Milei por su discurso s | Un fallo judicial desató la desconfianza entr |\n| **El Destape** | `political_opposition` | **+6.0** | Los pasivos remunerados del BCRA alcanzaron e | La economía de Milei lleva 19 meses en recesi |\n| **Perfil** | `general` | **-3.8** | Sin focos destacados | ¿Podrá Javier Milei evitar un nuevo ‘cepo cam |\n| **Cadena 3** | `federal` | **-5.1** | Cadena 3 en la F1. Franco Colapinto sufrió co | Sin focos destacados |\n| **La Capital (Rosario)** | `federal` | **-11.7** | Franco Colapinto quiere que Qatar sea un banc | Sin focos destacados |\n| **El Cronista Comercial** | `economy` | **-24.4** | Sin focos destacados | Trámite. Oficial | Quienes presenten el Formu |\n| **Crónica** | `popular` | **-27.1** | Jubilados: cuánto cobran en diciembre con agu | Confirman una alerta por tormentas, granizo y |\n| **La Nación** | `general` | **-45.9** | Agenda de TV y streaming del domingo: Boca, l | En los últimos diez años, casi 2 millones de  |\n| **La Voz del Interior** | `federal` | **-55.0** | Sin focos destacados | Nueva investigación de la UNC. Casi la mitad  |\n| **Ámbito Financiero** | `economy` | **-68.8** | Sin focos destacados | Lejos de las guerras y con precios competitiv |\n\n### 🌐 Pulso Espontáneo en Redes y Búsquedas\n- **Tendencias en X (Twitter Argentina):** #Montiel, #Driussi, #Otamendi, #Almada, #Espíndola, #Ponzio, #Vélez, #Damon\n- **Mayor Aceleración en Google Trends:** plantium s.a., ministro de economía, radio, clasificación f1, loto plus, los angeles, ferrocarril, terremoto\n\n*Informe generado automáticamente por el Sistema de Monitoreo de Humor Social Argentino (IHSA).*\n"
+      "covers": [
+        {
+          "source_id": "clarin",
+          "name": "Clarín",
+          "path": "data/covers/2026-11-29/clarin.jpg"
+        },
+        {
+          "source_id": "lanacion",
+          "name": "La Nación",
+          "path": "data/covers/2026-11-29/lanacion.jpg"
+        }
+      ],
+      "report_md": "# 🇦🇷 Boletín Ejecutivo de Humor Social — 2026-11-29\n\n**Índice IHSA Consolidado:** **`-4.7 / 100`**  \n**Diagnóstico:** **Neutro / Equilibrio**  \n**Variación 24h:** -4.0 pts respecto a ayer (-0.7 pts)  \n\n\n### 📊 Ejes Emocionales del Día (Escala -10 a +10)\n- **🌱 Optimismo vs. Pesimismo:** `-2.3`\n- **🕊️ Calma vs. Conflicto / Bronca:** `-0.6`\n- **⚓ Confianza vs. Incertidumbre:** `-2.6`\n- **☀️ Alegría vs. Tristeza / Duelo:** `+5.5`\n\n### 🔬 Indicadores Avanzados y Metodología Internacional\n- **⚡ Brecha de Polarización Editorial (\"Brecha de Grieta\"):** `7.8 pts` — *(Banda de convergencia normal)*\n- **🏎️ Amortiguador Deportivo Patriótico (Decompression Buffer):** `+5.0 pts` *(Alivio emocional provisto por hitos patrios frente a la tensión socioeconómica)*\n\n### 💡 Diagnóstico y Síntesis Analítica\nEl Humor Social del día se ubica en -4.7 pts (Neutro / Equilibrio). Ejes promedio: Optimismo -2.3, Calma -0.6, Confianza -2.6, Alegría +5.5.\n\n### 📰 Matriz Comparativa de Medios Monitoreados\n| Medio | Enfoque | Score IHSA | Principal Foco Positivo | Principal Foco de Tensión |\n| :--- | :--- | :---: | :--- | :--- |\n| **TN (Todo Noticias)** | `general` | **+24.5** | Alquiló un auto en sus vacaciones en Río de J | Sin focos destacados |\n| **Crónica** | `popular` | **+23.8** | Jubilados: cuánto cobran en diciembre con agu | Sin focos destacados |\n| **La Capital (Rosario)** | `federal` | **+18.9** | Una sólida carrera de Franco Colapinto en un  | Sin focos destacados |\n| **Cadena 3** | `federal` | **+15.0** | Fórmula 1. Colapinto terminó 13° en el GP de  | Sin focos destacados |\n| **Clarín** | `general` | **+0.0** | Sin focos destacados | Sin focos destacados |\n| **C5N** | `political_opposition` | **-4.2** | España define su futuro: crecimiento económic | Tener empleo ya no alcanza: 7 de 10 trabajado |\n| **Infobae** | `general` | **-8.1** | Sin focos destacados | Sin focos destacados |\n| **La Nación** | `general` | **-9.9** | Sin focos destacados | Sin focos destacados |\n| **Página/12** | `political_left` | **-18.1** | Sin focos destacados | Sin focos destacados |\n| **El Destape** | `political_opposition` | **-19.2** | La paradoja de la paz social en tiempos de Mi | La economía de Milei lleva 19 meses en recesi |\n| **La Voz del Interior** | `federal` | **-23.8** | F1. Colapinto terminó 13° en Qatar: una carre | Nueva investigación de la UNC. Casi la mitad  |\n| **El Cronista Comercial** | `economy` | **-26.4** | Sin focos destacados | Trámite. Oficial | Quienes presenten el Formu |\n| **Ámbito Financiero** | `economy` | **-33.8** | Argentina quedó fuera de las 100 economías co | Lejos de las guerras y con precios competitiv |\n| **Perfil** | `general` | **-51.0** | Una parada de más de 8 segundos: el error de  | A pesar de la suba del dólar, el campo solo v |\n\n### 🌐 Pulso Espontáneo en Redes y Búsquedas\n- **Tendencias en X (Twitter Argentina):** #Arsenal, #Alpine, #Franco, #Donnarumma, #Gyokeres, #Russell, #Manchester City, #Timber\n- **Mayor Aceleración en Google Trends:** cerro - guaraní, como fc, agustín canapino, los ronisch, lyon - mónaco, pp españa, china suárez, miniserie\n\n*Informe generado automáticamente por el Sistema de Monitoreo de Humor Social Argentino (IHSA).*\n"
     },
     "2026-11-28": {
       "date": "2026-11-28",
@@ -5634,246 +5645,296 @@
   "evaluations": {
     "2026-11-29": [
       {
-        "id": 3627,
-        "date": "2026-11-29",
-        "source_id": "pagina12",
-        "source_name": "Página/12",
-        "category": "political_left",
-        "composite_score": 36.85,
-        "optimismo": 6.7,
-        "calma": 6.7,
-        "confianza": 0.0,
-        "alegria": 0.0,
-        "key_themes": [
-          "Bcra",
-          "Cinco",
-          "Mentiras",
-          "Gobierno",
-          "Sigue"
-        ],
-        "positive_drivers": [
-          "Si te he visto no me acuerdo"
-        ],
-        "negative_drivers": [],
-        "justification": "Evaluación heurística de 6 titulares de Página/12. Se detectaron 1 focos positivos y 0 focos de preocupación o conflicto. Temas dominantes: Bcra, Cinco, Mentiras, Gobierno, Sigue.",
-        "cover_path": ""
-      },
-      {
-        "id": 3626,
+        "id": 3640,
         "date": "2026-11-29",
         "source_id": "tn",
         "source_name": "TN (Todo Noticias)",
         "category": "general",
-        "composite_score": 13.2,
+        "composite_score": 24.5,
         "optimismo": 0.0,
-        "calma": 3.3,
-        "confianza": 0.0,
-        "alegria": 3.3,
-        "key_themes": [
-          "Vivo",
-          "Fecha",
-          "Hora",
-          "Dónde",
-          "Formaciones"
-        ],
-        "positive_drivers": [],
-        "negative_drivers": [],
-        "justification": "Evaluación heurística de 25 titulares de TN (Todo Noticias). Se detectaron 0 focos positivos y 0 focos de preocupación o conflicto. Temas dominantes: Vivo, Fecha, Hora, Dónde, Formaciones.",
-        "cover_path": ""
-      },
-      {
-        "id": 3621,
-        "date": "2026-11-29",
-        "source_id": "clarin",
-        "source_name": "Clarín",
-        "category": "general",
-        "composite_score": 10.95,
-        "optimismo": 0.0,
-        "calma": 0.0,
-        "confianza": 0.0,
-        "alegria": 7.3,
-        "key_themes": [
-          "Gobierno",
-          "Milei",
-          "Daniel",
-          "Hadad",
-          "Paso"
-        ],
-        "positive_drivers": [
-          "Suspensión de las PASO: el PJ prepara su tercera cumbre con Massa, Máximo y Kicillof y quiere dar el golpe en Diputados"
-        ],
-        "negative_drivers": [],
-        "justification": "Evaluación heurística de 10 titulares de Clarín. Se detectaron 1 focos positivos y 0 focos de preocupación o conflicto. Temas dominantes: Gobierno, Milei, Daniel, Hadad, Paso.",
-        "cover_path": ""
-      },
-      {
-        "id": 3623,
-        "date": "2026-11-29",
-        "source_id": "infobae",
-        "source_name": "Infobae",
-        "category": "general",
-        "composite_score": 8.05,
-        "optimismo": -6.7,
-        "calma": 7.3,
-        "confianza": 3.3,
-        "alegria": 0.0,
-        "key_themes": [
-          "Noviembre",
-          "Nuevo",
-          "Resultado",
-          "Números",
-          "Ganadores"
-        ],
-        "positive_drivers": [
-          "Gobierno seguirá desmontando esquemas de seguridad de la UNP y ordenó aumentar al 45% la participación de veteranos"
-        ],
-        "negative_drivers": [],
-        "justification": "Evaluación heurística de 23 titulares de Infobae. Se detectaron 1 focos positivos y 0 focos de preocupación o conflicto. Temas dominantes: Noviembre, Nuevo, Resultado, Números, Ganadores.",
-        "cover_path": ""
-      },
-      {
-        "id": 3634,
-        "date": "2026-11-29",
-        "source_id": "c5n",
-        "source_name": "C5N",
-        "category": "political_opposition",
-        "composite_score": 6.35,
-        "optimismo": -3.3,
-        "calma": 0.5,
+        "calma": 3.8,
         "confianza": 0.0,
         "alegria": 10.0,
         "key_themes": [
-          "Milei",
-          "Mala",
-          "Volvió",
-          "Nuevo",
-          "Palmeiras"
+          "Fecha",
+          "Vivo",
+          "Qatar",
+          "Franco",
+          "Colapinto"
         ],
         "positive_drivers": [
-          "Nancy Pazos fulminó a Milei por su discurso sobre la libertad de expresión: \"Cambiaste la hoguera por la tijera\"",
-          "Un fallo judicial desató la desconfianza entre actores clave del Gobierno",
-          "Milei cerró una mala semana con una victoria política local y una aplastante derrota internacional"
-        ],
-        "negative_drivers": [
-          "Un fallo judicial desató la desconfianza entre actores clave del Gobierno"
-        ],
-        "justification": "Evaluación heurística de 23 titulares de C5N. Se detectaron 3 focos positivos y 1 focos de preocupación o conflicto. Temas dominantes: Milei, Mala, Volvió, Nuevo, Palmeiras.",
-        "cover_path": ""
-      },
-      {
-        "id": 3625,
-        "date": "2026-11-29",
-        "source_id": "eldestape",
-        "source_name": "El Destape",
-        "category": "political_opposition",
-        "composite_score": 5.95,
-        "optimismo": -4.1,
-        "calma": 7.3,
-        "confianza": 0.0,
-        "alegria": 0.0,
-        "key_themes": [
-          "Milei",
-          "Economía",
-          "Recesión",
-          "Armado",
-          "Lleva"
-        ],
-        "positive_drivers": [
-          "Los pasivos remunerados del BCRA alcanzaron el récord de 6 billones de pesos",
-          "La paradoja de la paz social en tiempos de Milei"
-        ],
-        "negative_drivers": [
-          "La economía de Milei lleva 19 meses en recesión",
-          "El dogmatismo del tándem Milei-Caputo y las consecuencias de una recesión permanente"
-        ],
-        "justification": "Evaluación heurística de 20 titulares de El Destape. Se detectaron 2 focos positivos y 2 focos de preocupación o conflicto. Temas dominantes: Milei, Economía, Recesión, Armado, Lleva.",
-        "cover_path": ""
-      },
-      {
-        "id": 3630,
-        "date": "2026-11-29",
-        "source_id": "perfil",
-        "source_name": "Perfil",
-        "category": "general",
-        "composite_score": -3.75,
-        "optimismo": 3.3,
-        "calma": 3.3,
-        "confianza": -7.3,
-        "alegria": 0.0,
-        "key_themes": [
-          "Electoral",
-          "Frente",
-          "Argentina",
-          "Canasta",
-          "Jubilados"
-        ],
-        "positive_drivers": [],
-        "negative_drivers": [
-          "¿Podrá Javier Milei evitar un nuevo ‘cepo cambiario’ en el año electoral?"
-        ],
-        "justification": "Evaluación heurística de 22 titulares de Perfil. Se detectaron 0 focos positivos y 1 focos de preocupación o conflicto. Temas dominantes: Electoral, Frente, Argentina, Canasta, Jubilados.",
-        "cover_path": ""
-      },
-      {
-        "id": 3631,
-        "date": "2026-11-29",
-        "source_id": "cadena3",
-        "source_name": "Cadena 3",
-        "category": "federal",
-        "composite_score": -5.1,
-        "optimismo": 0.0,
-        "calma": -3.3,
-        "confianza": 0.0,
-        "alegria": 2.1,
-        "key_themes": [
-          "Córdoba",
-          "Argentina",
-          "Audio",
-          "Vida",
-          "Rosario"
-        ],
-        "positive_drivers": [
-          "Cadena 3 en la F1. Franco Colapinto sufrió con el Alpine y largará 14° en el Gran Premio de Qatar: cómo quedó la grilla"
+          "Alquiló un auto en sus vacaciones en Río de Janeiro, lo chocaron y le hicieron pagar el arreglo: la Justicia ordenó indemnizarlo",
+          "Video: el error de los mecánicos de Alpine en la parada de boxes que complicó a Franco Colapinto en el GP de Qatar",
+          "Franco Colapinto terminó 13° en el GP de Qatar de la Fórmula 1 y no pudo sumar puntos"
         ],
         "negative_drivers": [],
-        "justification": "Evaluación heurística de 24 titulares de Cadena 3. Se detectaron 1 focos positivos y 0 focos de preocupación o conflicto. Temas dominantes: Córdoba, Argentina, Audio, Vida, Rosario.",
+        "justification": "Evaluación heurística de 24 titulares de TN (Todo Noticias). Se detectaron 3 focos positivos y 0 focos de preocupación o conflicto. Temas dominantes: Fecha, Vivo, Qatar, Franco, Colapinto.",
         "cover_path": ""
       },
       {
-        "id": 3633,
+        "id": 3638,
+        "date": "2026-11-29",
+        "source_id": "cronica",
+        "source_name": "Crónica",
+        "category": "popular",
+        "composite_score": 23.75,
+        "optimismo": 10.0,
+        "calma": -6.7,
+        "confianza": 0.0,
+        "alegria": 7.0,
+        "key_themes": [
+          "Murió",
+          "Video",
+          "Después",
+          "Joven",
+          "Reveló"
+        ],
+        "positive_drivers": [
+          "Jubilados: cuánto cobran en diciembre con aguinaldo y bono",
+          "Colapinto tuvo problemas en el GP de Qatar de Fórmula 1: puesto 13 y ganó Antonelli"
+        ],
+        "negative_drivers": [],
+        "justification": "Evaluación heurística de 24 titulares de Crónica. Se detectaron 2 focos positivos y 0 focos de preocupación o conflicto. Temas dominantes: Murió, Video, Después, Joven, Reveló.",
+        "cover_path": ""
+      },
+      {
+        "id": 3647,
         "date": "2026-11-29",
         "source_id": "lacapital",
         "source_name": "La Capital (Rosario)",
         "category": "federal",
-        "composite_score": -11.65,
-        "optimismo": -3.3,
-        "calma": -6.7,
+        "composite_score": 18.9,
+        "optimismo": 3.3,
+        "calma": 0.0,
         "confianza": 0.0,
-        "alegria": 10.0,
+        "alegria": 6.0,
         "key_themes": [
           "Rosario",
-          "Colapinto",
-          "Qatar",
           "Central",
-          "Tiempo"
+          "Santa",
+          "Ante",
+          "Cambia"
         ],
         "positive_drivers": [
-          "Franco Colapinto quiere que Qatar sea un banco de pruebas para el 2027",
-          "Franco Colapinto no pudo llegar a Q3 en Qatar y saldrá detrás de Pierre Gasly",
-          "El último ensayo de Colapinto en Qatar apenas mejoró las perspectivas para clasificar"
+          "Una sólida carrera de Franco Colapinto en un aburrido GP de Qatar"
         ],
         "negative_drivers": [],
-        "justification": "Evaluación heurística de 25 titulares de La Capital (Rosario). Se detectaron 3 focos positivos y 0 focos de preocupación o conflicto. Temas dominantes: Rosario, Colapinto, Qatar, Central, Tiempo.",
+        "justification": "Evaluación heurística de 23 titulares de La Capital (Rosario). Se detectaron 1 focos positivos y 0 focos de preocupación o conflicto. Temas dominantes: Rosario, Central, Santa, Ante, Cambia.",
         "cover_path": ""
       },
       {
-        "id": 3629,
+        "id": 3645,
+        "date": "2026-11-29",
+        "source_id": "cadena3",
+        "source_name": "Cadena 3",
+        "category": "federal",
+        "composite_score": 15.0,
+        "optimismo": 0.0,
+        "calma": 0.0,
+        "confianza": 0.0,
+        "alegria": 10.0,
+        "key_themes": [
+          "Córdoba",
+          "Sánchez",
+          "Milei",
+          "Opinión",
+          "Operativo"
+        ],
+        "positive_drivers": [
+          "Fórmula 1. Colapinto terminó 13° en el GP de Qatar tras una mala parada de Alpine: ganó Antonelli"
+        ],
+        "negative_drivers": [],
+        "justification": "Evaluación heurística de 20 titulares de Cadena 3. Se detectaron 1 focos positivos y 0 focos de preocupación o conflicto. Temas dominantes: Córdoba, Sánchez, Milei, Opinión, Operativo.",
+        "cover_path": ""
+      },
+      {
+        "id": 3635,
+        "date": "2026-11-29",
+        "source_id": "clarin",
+        "source_name": "Clarín",
+        "category": "general",
+        "composite_score": 0.0,
+        "optimismo": 0.0,
+        "calma": 0.0,
+        "confianza": 0.0,
+        "alegria": 0.0,
+        "key_themes": [
+          "Gobierno",
+          "Milei",
+          "Presidente",
+          "Daniel",
+          "Hadad"
+        ],
+        "positive_drivers": [],
+        "negative_drivers": [],
+        "justification": "Evaluación heurística de 10 titulares de Clarín. Se detectaron 0 focos positivos y 0 focos de preocupación o conflicto. Temas dominantes: Gobierno, Milei, Presidente, Daniel, Hadad.",
+        "cover_path": "/home/runner/work/humor-social/humor-social/data/covers/2026-11-29/clarin.jpg"
+      },
+      {
+        "id": 3648,
+        "date": "2026-11-29",
+        "source_id": "c5n",
+        "source_name": "C5N",
+        "category": "political_opposition",
+        "composite_score": -4.15,
+        "optimismo": 0.6,
+        "calma": 0.5,
+        "confianza": -6.7,
+        "alegria": 8.6,
+        "key_themes": [
+          "Milei",
+          "Colapinto",
+          "Gran",
+          "Premio",
+          "Qatar"
+        ],
+        "positive_drivers": [
+          "España define su futuro: crecimiento económico con alquileres imposibles y el rol del Estado bajo prueba",
+          "Nancy Pazos fulminó a Milei por su discurso sobre la libertad de expresión: \"Cambiaste la hoguera por la tijera\"",
+          "Colapinto explotó contra Alpine por las demoras en el Gran Premio de Qatar: \"Perdí muchas posiciones\""
+        ],
+        "negative_drivers": [
+          "Tener empleo ya no alcanza: 7 de 10 trabajadores ganan por debajo de la canasta básica"
+        ],
+        "justification": "Evaluación heurística de 23 titulares de C5N. Se detectaron 3 focos positivos y 1 focos de preocupación o conflicto. Temas dominantes: Milei, Colapinto, Gran, Premio, Qatar.",
+        "cover_path": ""
+      },
+      {
+        "id": 3637,
+        "date": "2026-11-29",
+        "source_id": "infobae",
+        "source_name": "Infobae",
+        "category": "general",
+        "composite_score": -8.1,
+        "optimismo": -3.3,
+        "calma": -3.3,
+        "confianza": 0.0,
+        "alegria": 6.7,
+        "key_themes": [
+          "Vivo",
+          "Minuto",
+          "Liga",
+          "Electoral",
+          "Posiciones"
+        ],
+        "positive_drivers": [],
+        "negative_drivers": [],
+        "justification": "Evaluación heurística de 21 titulares de Infobae. Se detectaron 0 focos positivos y 0 focos de preocupación o conflicto. Temas dominantes: Vivo, Minuto, Liga, Electoral, Posiciones.",
+        "cover_path": ""
+      },
+      {
+        "id": 3636,
+        "date": "2026-11-29",
+        "source_id": "lanacion",
+        "source_name": "La Nación",
+        "category": "general",
+        "composite_score": -9.9,
+        "optimismo": -3.3,
+        "calma": 0.0,
+        "confianza": 0.0,
+        "alegria": 0.0,
+        "key_themes": [
+          "Central",
+          "Vivo",
+          "Canal",
+          "Pasan",
+          "Años"
+        ],
+        "positive_drivers": [],
+        "negative_drivers": [],
+        "justification": "Evaluación heurística de 24 titulares de La Nación. Se detectaron 0 focos positivos y 0 focos de preocupación o conflicto. Temas dominantes: Central, Vivo, Canal, Pasan, Años.",
+        "cover_path": "/home/runner/work/humor-social/humor-social/data/covers/2026-11-29/lanacion.jpg"
+      },
+      {
+        "id": 3641,
+        "date": "2026-11-29",
+        "source_id": "pagina12",
+        "source_name": "Página/12",
+        "category": "political_left",
+        "composite_score": -18.15,
+        "optimismo": -3.3,
+        "calma": -3.3,
+        "confianza": 0.0,
+        "alegria": 0.0,
+        "key_themes": [
+          "Ministro",
+          "Narnia",
+          "Economía",
+          "Busca",
+          "Encuentra"
+        ],
+        "positive_drivers": [],
+        "negative_drivers": [],
+        "justification": "Evaluación heurística de 6 titulares de Página/12. Se detectaron 0 focos positivos y 0 focos de preocupación o conflicto. Temas dominantes: Ministro, Narnia, Economía, Busca, Encuentra.",
+        "cover_path": ""
+      },
+      {
+        "id": 3639,
+        "date": "2026-11-29",
+        "source_id": "eldestape",
+        "source_name": "El Destape",
+        "category": "political_opposition",
+        "composite_score": -19.25,
+        "optimismo": -10.0,
+        "calma": -1.7,
+        "confianza": 0.0,
+        "alegria": 10.0,
+        "key_themes": [
+          "Milei",
+          "Contra",
+          "Recesión",
+          "Malvinas",
+          "Fallo"
+        ],
+        "positive_drivers": [
+          "La paradoja de la paz social en tiempos de Milei",
+          "Alpine le arruinó la carrera a Franco Colapinto en Qatar y terminó 13",
+          "La CGT mantiene el plan de lucha contra Milei y protestará antes de las Fiestas"
+        ],
+        "negative_drivers": [
+          "La economía de Milei lleva 19 meses en recesión",
+          "El dogmatismo del tándem Milei-Caputo y las consecuencias de una recesión permanente",
+          "La CGT mantiene el plan de lucha contra Milei y protestará antes de las Fiestas"
+        ],
+        "justification": "Evaluación heurística de 20 titulares de El Destape. Se detectaron 3 focos positivos y 3 focos de preocupación o conflicto. Temas dominantes: Milei, Contra, Recesión, Malvinas, Fallo.",
+        "cover_path": ""
+      },
+      {
+        "id": 3646,
+        "date": "2026-11-29",
+        "source_id": "lavoz",
+        "source_name": "La Voz del Interior",
+        "category": "federal",
+        "composite_score": -23.75,
+        "optimismo": -7.9,
+        "calma": -4.7,
+        "confianza": 0.0,
+        "alegria": 7.8,
+        "key_themes": [
+          "Córdoba",
+          "Podés",
+          "Votarlo",
+          "Candidato",
+          "Deportista"
+        ],
+        "positive_drivers": [
+          "F1. Colapinto terminó 13° en Qatar: una carrera de mayor a menor y victoria de Antonelli",
+          "Fórmula 1. Mercedes dominó en Lusail, Antonelli celebró y Colapinto quedó lejos de los puntos"
+        ],
+        "negative_drivers": [
+          "Nueva investigación de la UNC. Casi la mitad de los hogares cordobeses presenta algún tipo de pobreza"
+        ],
+        "justification": "Evaluación heurística de 22 titulares de La Voz del Interior. Se detectaron 2 focos positivos y 1 focos de preocupación o conflicto. Temas dominantes: Córdoba, Podés, Votarlo, Candidato, Deportista.",
+        "cover_path": ""
+      },
+      {
+        "id": 3643,
         "date": "2026-11-29",
         "source_id": "cronista",
         "source_name": "El Cronista Comercial",
         "category": "economy",
-        "composite_score": -24.35,
-        "optimismo": -4.4,
+        "composite_score": -26.45,
+        "optimismo": -5.1,
         "calma": 6.7,
         "confianza": -9.3,
         "alegria": 0.0,
@@ -5881,120 +5942,70 @@
           "Quienes",
           "Disposición",
           "Podrán",
-          "Oficial",
-          "Uscis"
+          "Uscis",
+          "Normativa"
         ],
         "positive_drivers": [],
         "negative_drivers": [
           "Trámite. Oficial | Quienes presenten el Formulario 2555 del IRS con su declaración de impuestos no calificarán para el Crédito Tributario por Ingresos de Trabajo"
         ],
-        "justification": "Evaluación heurística de 24 titulares de El Cronista Comercial. Se detectaron 0 focos positivos y 1 focos de preocupación o conflicto. Temas dominantes: Quienes, Disposición, Podrán, Oficial, Uscis.",
+        "justification": "Evaluación heurística de 24 titulares de El Cronista Comercial. Se detectaron 0 focos positivos y 1 focos de preocupación o conflicto. Temas dominantes: Quienes, Disposición, Podrán, Uscis, Normativa.",
         "cover_path": ""
       },
       {
-        "id": 3624,
-        "date": "2026-11-29",
-        "source_id": "cronica",
-        "source_name": "Crónica",
-        "category": "popular",
-        "composite_score": -27.1,
-        "optimismo": -0.7,
-        "calma": -10.0,
-        "confianza": 0.0,
-        "alegria": 0.0,
-        "key_themes": [
-          "Gobierno",
-          "Jubilados",
-          "Diciembre",
-          "Malvinas",
-          "Tribunal"
-        ],
-        "positive_drivers": [
-          "Jubilados: cuánto cobran en diciembre con aguinaldo y bono"
-        ],
-        "negative_drivers": [
-          "Confirman una alerta por tormentas, granizo y fuertes ráfagas en Buenos Aires mientras el calor llega a 34 grados"
-        ],
-        "justification": "Evaluación heurística de 24 titulares de Crónica. Se detectaron 1 focos positivos y 1 focos de preocupación o conflicto. Temas dominantes: Gobierno, Jubilados, Diciembre, Malvinas, Tribunal.",
-        "cover_path": ""
-      },
-      {
-        "id": 3622,
-        "date": "2026-11-29",
-        "source_id": "lanacion",
-        "source_name": "La Nación",
-        "category": "general",
-        "composite_score": -45.9,
-        "optimismo": -8.3,
-        "calma": 0.0,
-        "confianza": -10.0,
-        "alegria": 6.0,
-        "key_themes": [
-          "Años",
-          "Diez",
-          "Salida",
-          "Habló",
-          "Voto"
-        ],
-        "positive_drivers": [
-          "Agenda de TV y streaming del domingo: Boca, los Pumas, Colapinto, seven, Argentina en básquet y polo"
-        ],
-        "negative_drivers": [
-          "En los últimos diez años, casi 2 millones de argentinos con trabajo cayeron en la pobreza"
-        ],
-        "justification": "Evaluación heurística de 24 titulares de La Nación. Se detectaron 1 focos positivos y 1 focos de preocupación o conflicto. Temas dominantes: Años, Diez, Salida, Habló, Voto.",
-        "cover_path": ""
-      },
-      {
-        "id": 3632,
-        "date": "2026-11-29",
-        "source_id": "lavoz",
-        "source_name": "La Voz del Interior",
-        "category": "federal",
-        "composite_score": -55.0,
-        "optimismo": -10.0,
-        "calma": -10.0,
-        "confianza": 0.0,
-        "alegria": 0.0,
-        "key_themes": [
-          "Cómo",
-          "Argentina",
-          "Instituto",
-          "Llaryora",
-          "Precios"
-        ],
-        "positive_drivers": [],
-        "negative_drivers": [
-          "Nueva investigación de la UNC. Casi la mitad de los hogares cordobeses presenta algún tipo de pobreza"
-        ],
-        "justification": "Evaluación heurística de 24 titulares de La Voz del Interior. Se detectaron 0 focos positivos y 1 focos de preocupación o conflicto. Temas dominantes: Cómo, Argentina, Instituto, Llaryora, Precios.",
-        "cover_path": ""
-      },
-      {
-        "id": 3628,
+        "id": 3642,
         "date": "2026-11-29",
         "source_id": "ambito",
         "source_name": "Ámbito Financiero",
         "category": "economy",
-        "composite_score": -68.8,
-        "optimismo": -10.0,
-        "calma": -7.3,
+        "composite_score": -33.75,
+        "optimismo": -3.6,
+        "calma": 0.0,
         "confianza": -10.0,
-        "alegria": 6.3,
+        "alegria": 4.7,
         "key_themes": [
-          "Javier",
-          "Milei",
-          "Bajo",
           "Argentina",
-          "Palmeiras"
+          "Guerra",
+          "Milei",
+          "Mayor",
+          "Económica"
         ],
-        "positive_drivers": [],
+        "positive_drivers": [
+          "Argentina quedó fuera de las 100 economías con mayor crecimiento proyectado para 2026, según datos del FMI",
+          "YPF anunciará la mayor inversión de la historia argentina: desembolsará casi u$s15.000 millones en los primeros dos años",
+          "Franco Colapinto terminó 13° en el GP de Qatar por un error de Alpine: Antonelli ganó su décima carrera"
+        ],
         "negative_drivers": [
-          "Lejos de las guerras y con precios competitivos: por qué los extranjeros ponen la mira en las propiedades argentinas",
-          "La economía lleva 15 años de estancamiento: ¿por qué la recesión bajo el gobierno de Javier Milei es diferente?",
-          "Javier Milei mantiene la tensión diplomática con Lula da Silva: lo llamó \"corrupto\" y dijo que no le interesa ir a su asunción"
+          "Lejos de las guerras y con precios competitivos: por qué los extranjeros ponen la mira en las propiedades argentinas"
         ],
-        "justification": "Evaluación heurística de 18 titulares de Ámbito Financiero. Se detectaron 0 focos positivos y 3 focos de preocupación o conflicto. Temas dominantes: Javier, Milei, Bajo, Argentina, Palmeiras.",
+        "justification": "Evaluación heurística de 18 titulares de Ámbito Financiero. Se detectaron 3 focos positivos y 1 focos de preocupación o conflicto. Temas dominantes: Argentina, Guerra, Milei, Mayor, Económica.",
+        "cover_path": ""
+      },
+      {
+        "id": 3644,
+        "date": "2026-11-29",
+        "source_id": "perfil",
+        "source_name": "Perfil",
+        "category": "general",
+        "composite_score": -51.0,
+        "optimismo": -10.0,
+        "calma": 0.0,
+        "confianza": -10.0,
+        "alegria": 6.0,
+        "key_themes": [
+          "Elecciones",
+          "Gobierno",
+          "Malvinas",
+          "Argentina",
+          "Baja"
+        ],
+        "positive_drivers": [
+          "Una parada de más de 8 segundos: el error de Alpine que arruinó la carrera de Colapinto en Qatar"
+        ],
+        "negative_drivers": [
+          "A pesar de la suba del dólar, el campo solo vende lo necesario y baja sus expectativas de inversiones"
+        ],
+        "justification": "Evaluación heurística de 20 titulares de Perfil. Se detectaron 1 focos positivos y 1 focos de preocupación o conflicto. Temas dominantes: Elecciones, Gobierno, Malvinas, Argentina, Baja.",
         "cover_path": ""
       }
     ],
@@ -45536,6 +45547,126 @@
         "u": "https://www.ambito.com/politica/javier-milei-respondio-las-criticas-pedro-sanchez-los-jefes-estado-son-aves-paso-n6350412"
       },
       {
+        "s": "ambito",
+        "n": "Ámbito Financiero",
+        "t": "YPF anunciará la mayor inversión de la historia argentina: desembolsará casi u$s15.000 millones en los primeros dos años",
+        "u": "https://www.ambito.com/energia/ypf-anunciara-la-mayor-inversion-la-historia-argentina-desembolsara-casi-us15000-millones-los-primeros-dos-anos-n6350493"
+      },
+      {
+        "s": "ambito",
+        "n": "Ámbito Financiero",
+        "t": "Elecciones en España: el Partido Popular y el PSOE batallan cabeza a cabeza por el primer lugar",
+        "u": "https://www.ambito.com/elecciones-espana-el-partido-popular-y-el-psoe-batallan-cabeza-cabeza-el-primer-lugar-n6350545"
+      },
+      {
+        "s": "ambito",
+        "n": "Ámbito Financiero",
+        "t": "Elecciones en España: la participación electoral marca un récord histórico de más de 68% y supera en 15 puntos a la de 2023",
+        "u": "https://www.ambito.com/mundo/elecciones-espana-la-participacion-electoral-marca-un-record-historico-y-supera-cinco-puntos-la-2023-n6350500"
+      },
+      {
+        "s": "ambito",
+        "n": "Ámbito Financiero",
+        "t": "Crisis salarial: siete de cada diez trabajadores argentinos no cubren la canasta básica familiar",
+        "u": "https://www.ambito.com/economia/crisis-salarial-siete-cada-diez-trabajadores-argentinos-no-cubren-la-canasta-basica-familiar-n6350542"
+      },
+      {
+        "s": "ambito",
+        "n": "Ámbito Financiero",
+        "t": "Congreso: lo que dejó la última semana de sesiones ordinarias y los desafíos que deberá enfrentar Milei",
+        "u": "https://www.ambito.com/congreso-lo-que-dejo-la-ultima-semana-sesiones-ordinarias-y-los-desafios-que-debera-enfrentar-milei-n6350111"
+      },
+      {
+        "s": "ambito",
+        "n": "Ámbito Financiero",
+        "t": "Lejos de las guerras y con precios competitivos: por qué los extranjeros ponen la mira en las propiedades argentinas",
+        "u": "https://www.ambito.com/real-estate/lejos-las-guerras-y-precios-competitivos-que-los-extranjeros-ponen-la-mira-las-propiedades-argentinas-n6350116"
+      },
+      {
+        "s": "ambito",
+        "n": "Ámbito Financiero",
+        "t": "Franco Colapinto terminó 13° en el GP de Qatar por un error de Alpine: Antonelli ganó su décima carrera",
+        "u": "https://www.ambito.com/deportes/franco-colapinto-termino-13-el-gp-qatar-un-error-alpine-antonelli-gano-su-decima-carrera-n6350538"
+      },
+      {
+        "s": "ambito",
+        "n": "Ámbito Financiero",
+        "t": "Hernán Lacunza: “El estancamiento de la actividad económica es producto de usar el dólar como ancla”",
+        "u": "https://www.ambito.com/economia/hernan-lacunza-el-estancamiento-la-actividad-economica-es-producto-usar-el-dolar-como-ancla-n6350394"
+      },
+      {
+        "s": "ambito",
+        "n": "Ámbito Financiero",
+        "t": "Swap con China: el apresurado anuncio de Luis Caputo y el gesto que Pekín espera de Javier Milei",
+        "u": "https://www.ambito.com/economia/swap-china-el-apresurado-anuncio-luis-caputo-y-el-gesto-que-pekin-espera-javier-milei-n6350344"
+      },
+      {
+        "s": "ambito",
+        "n": "Ámbito Financiero",
+        "t": "Tras el fallo adverso por Malvinas, el Gobierno busca acelerar la sanción de la ley de Defensa de la Soberanía Nacional",
+        "u": "https://www.ambito.com/politica/tras-el-fallo-adverso-malvinas-el-gobierno-busca-acelerar-la-sancion-la-ley-defensa-la-soberania-nacional-n6350539"
+      },
+      {
+        "s": "ambito",
+        "n": "Ámbito Financiero",
+        "t": "Argentina quedó fuera de las 100 economías con mayor crecimiento proyectado para 2026, según datos del FMI",
+        "u": "https://www.ambito.com/economia/argentina-quedo-fuera-las-100-s-mayor-crecimiento-proyectado-2026-segun-datos-del-fmi-n6350474"
+      },
+      {
+        "s": "ambito",
+        "n": "Ámbito Financiero",
+        "t": "¿Baja de impuestos en 2027? El recorte de fondos nacionales pone contra las cuerdas a las provincias",
+        "u": "https://www.ambito.com/economia/baja-impuestos-2027-el-recorte-fondos-nacionales-pone-contra-las-cuerdas-las-provincias-n6349791"
+      },
+      {
+        "s": "ambito",
+        "n": "Ámbito Financiero",
+        "t": "Antártida: el Irízar abre la campaña y detrás del hielo se juega otra batalla por el poder",
+        "u": "https://www.ambito.com/politica/antartida-el-irizar-abre-la-campana-y-detras-del-hielo-se-juega-otra-batalla-el-poder-n6350506"
+      },
+      {
+        "s": "ambito",
+        "n": "Ámbito Financiero",
+        "t": "Daniel Marx, sobre el 2001: \"No sé si había conciencia de la profundidad del problema en la Argentina\"",
+        "u": "https://www.ambito.com/economia/daniel-marx-el-2001-no-se-si-habia-conciencia-la-profundidad-del-problema-la-argentina-n6350192"
+      },
+      {
+        "s": "ambito",
+        "n": "Ámbito Financiero",
+        "t": "Israel pidió por primera vez la pena de muerte para un palestino acusado de terrorismo",
+        "u": "https://www.ambito.com/mundo/israel-pidio-primera-vez-la-pena-muerte-un-palestino-acusado-terrorismo-n6350534"
+      },
+      {
+        "s": "ambito",
+        "n": "Ámbito Financiero",
+        "t": "Daniel Hadad en baja: declinó candidatura presidencial y vende parte de sus medios",
+        "u": "https://www.ambito.com/politica/daniel-hadad-baja-declino-candidatura-presidencial-y-vende-parte-sus-medios-n6350448"
+      },
+      {
+        "s": "ambito",
+        "n": "Ámbito Financiero",
+        "t": "El Tribunal del Mar rechazó el pedido de la Argentina sobre el proyecto Sea Lion: \"Que cesen su guerra económica\"",
+        "u": "https://www.ambito.com/energia/malvinas-el-tribunal-del-mar-decide-si-frena-el-proyecto-petrolero-sea-lion-n6350204"
+      },
+      {
+        "s": "ambito",
+        "n": "Ámbito Financiero",
+        "t": "Lo que no se sabe de la guerra entre el Banco Central y la AGN por el oro argentino",
+        "u": "https://www.ambito.com/politica/lo-que-no-se-sabe-la-guerra-el-banco-central-y-la-agn-el-oro-argentino-n6350054"
+      },
+      {
+        "s": "ambito",
+        "n": "Ámbito Financiero",
+        "t": "Aliviar el bolsillo o cuidar las cuentas: el dilema económico que divide a EEUU",
+        "u": "https://www.ambito.com/negocios/aliviar-el-bolsillo-o-cuidar-las-cuentas-el-dilema-economico-que-divide-eeuu-n6350207"
+      },
+      {
+        "s": "ambito",
+        "n": "Ámbito Financiero",
+        "t": "El improbable ganador de la guerra en el Golfo",
+        "u": "https://www.ambito.com/negocios/el-improbable-ganador-la-guerra-el-golfo-n6350197"
+      },
+      {
         "s": "c5n",
         "n": "C5N",
         "t": "Elecciones en España: crecimiento económico con alquileres imposibles y el rol del Estado bajo prueba",
@@ -45683,6 +45814,156 @@
         "s": "c5n",
         "n": "C5N",
         "t": "Evelyn Botto reveló que Fede Bal se irá de viaje solo en pleno primer aniversario de novios: el inesperado plan que le propuso",
+        "u": "https://www.c5n.com"
+      },
+      {
+        "s": "c5n",
+        "n": "C5N",
+        "t": "Participación histórica en las elecciones en España: creció casi 15 puntos respecto de 2023",
+        "u": "https://www.c5n.com"
+      },
+      {
+        "s": "c5n",
+        "n": "C5N",
+        "t": "Colapinto explotó contra Alpine por las demoras en el Gran Premio de Qatar: \"Perdí muchas posiciones\"",
+        "u": "https://www.c5n.com"
+      },
+      {
+        "s": "c5n",
+        "n": "C5N",
+        "t": "Elecciones en España, minuto a minuto: comenzó el escrutinio y crece la expectativa por los resultados de unos comicios clave para Europa",
+        "u": "https://www.c5n.com/elecciones-espana-vivo-participacion-y-resultados-minuto-minuto-n255586"
+      },
+      {
+        "s": "c5n",
+        "n": "C5N",
+        "t": "España define su futuro: crecimiento económico con alquileres imposibles y el rol del Estado bajo prueba",
+        "u": "https://www.c5n.com"
+      },
+      {
+        "s": "c5n",
+        "n": "C5N",
+        "t": "Tener empleo ya no alcanza: 7 de 10 trabajadores ganan por debajo de la canasta básica",
+        "u": "https://www.c5n.com"
+      },
+      {
+        "s": "c5n",
+        "n": "C5N",
+        "t": "Colapinto terminó 13° en el Gran Premio de Qatar, que ganó sin problemas Antonelli",
+        "u": "https://www.c5n.com"
+      },
+      {
+        "s": "c5n",
+        "n": "C5N",
+        "t": "La irónica reacción de Pedro Sánchez al ser consultado sobre un acercamiento con Milei",
+        "u": "https://www.c5n.com"
+      },
+      {
+        "s": "c5n",
+        "n": "C5N",
+        "t": "Milei volvió a cruzar a Pedro Sánchez: \"Los jefes de Estado son aves de paso\"",
+        "u": "https://www.c5n.com"
+      },
+      {
+        "s": "c5n",
+        "n": "C5N",
+        "t": "Boca quiere seguir con su racha ganadora ante Gimnasia",
+        "u": "https://www.c5n.com"
+      },
+      {
+        "s": "c5n",
+        "n": "C5N",
+        "t": "El llanto de las tipas: la verdadera historia de la \"lluvia\" que cae de los árboles porteños",
+        "u": "https://www.c5n.com"
+      },
+      {
+        "s": "c5n",
+        "n": "C5N",
+        "t": "Un nuevo audio revela cómo se ofrecían cargos en ANDIS con el aval de la droguería Suizo Argentina",
+        "u": "https://www.c5n.com"
+      },
+      {
+        "s": "c5n",
+        "n": "C5N",
+        "t": "A qué hora cae un diluvio hoy en Buenos Aires y el centro del país: las zonas afectadas por el alerta",
+        "u": "https://www.c5n.com/sociedad/a-que-hora-cae-un-diluvio-hoy-buenos-aires-y-el-centro-del-pais-las-zonas-afectadas-el-alerta-n255557"
+      },
+      {
+        "s": "c5n",
+        "n": "C5N",
+        "t": "Se cansó de pagar y creó su propia plataforma: el invento argentino que desafía al negocio de las apps de citas",
+        "u": "https://www.c5n.com"
+      },
+      {
+        "s": "c5n",
+        "n": "C5N",
+        "t": "Terror en un kiosco de Córdoba: motochorros armados asaltaron a la encargada frente a las cámaras",
+        "u": "https://www.c5n.com"
+      },
+      {
+        "s": "c5n",
+        "n": "C5N",
+        "t": "El futuro después de la secundaria: las claves para que los padres ayuden a sus hijos a elegir una carrera",
+        "u": "https://www.c5n.com"
+      },
+      {
+        "s": "c5n",
+        "n": "C5N",
+        "t": "Grupo Indalo firmó un convenio de cooperación con productoras audiovisuales de China",
+        "u": "https://www.c5n.com"
+      },
+      {
+        "s": "c5n",
+        "n": "C5N",
+        "t": "Polémicas concesiones: la AGN auditará la licitación de la Hidrovía y la prórroga a Eurnekian",
+        "u": "https://www.c5n.com"
+      },
+      {
+        "s": "c5n",
+        "n": "C5N",
+        "t": "Germán Martínez en TVR: \"Discutir entre Caputo y Sturzenegger es como hacerlo entre Milei y Bullrich\"",
+        "u": "https://www.c5n.com"
+      },
+      {
+        "s": "c5n",
+        "n": "C5N",
+        "t": "Nancy Pazos fulminó a Milei por su discurso sobre la libertad de expresión: \"Cambiaste la hoguera por la tijera\"",
+        "u": "https://www.c5n.com"
+      },
+      {
+        "s": "c5n",
+        "n": "C5N",
+        "t": "Crisis en una fábrica de neumáticos: trabajadores llevan siete meses sin cobrar y denuncian un \"vaciamiento\" para forzar renuncias",
+        "u": "https://www.c5n.com"
+      },
+      {
+        "s": "c5n",
+        "n": "C5N",
+        "t": "Matías Alé reveló cómo está hoy tras su brote de 2015: \"Sé que no soy el hijo del Espíritu Santo\"",
+        "u": "https://www.c5n.com"
+      },
+      {
+        "s": "c5n",
+        "n": "C5N",
+        "t": "Luto en la música: murió Mike Love, cantante y cofundador de The Beach Boys",
+        "u": "https://www.c5n.com"
+      },
+      {
+        "s": "c5n",
+        "n": "C5N",
+        "t": "El líder de Gorillaz se subió al escenario para tocar cumbia con Damas Gratis",
+        "u": "https://www.c5n.com"
+      },
+      {
+        "s": "c5n",
+        "n": "C5N",
+        "t": "¿Emanuel Ortega volvió con su ex? Las llamativas coincidencias que encendieron las alarmas tras separarse de Julieta Prandi",
+        "u": "https://www.c5n.com"
+      },
+      {
+        "s": "c5n",
+        "n": "C5N",
+        "t": "Filtraron la primera foto de María Susini con su nuevo novio, un amigo de Facundo Arana: la furia del actor",
         "u": "https://www.c5n.com"
       },
       {
@@ -45836,6 +46117,156 @@
         "u": "https://www.cadena3.com"
       },
       {
+        "s": "cadena3",
+        "n": "Cadena 3",
+        "t": "La opinión de Rodolfo Barili",
+        "u": "https://www.cadena3.com"
+      },
+      {
+        "s": "cadena3",
+        "n": "Cadena 3",
+        "t": "La opinión de Pablo Sirvén",
+        "u": "https://www.cadena3.com"
+      },
+      {
+        "s": "cadena3",
+        "n": "Cadena 3",
+        "t": "La quinta pata del gato",
+        "u": "https://www.cadena3.com"
+      },
+      {
+        "s": "cadena3",
+        "n": "Cadena 3",
+        "t": "Los editoriales de Alberto Lotuf",
+        "u": "https://www.cadena3.com"
+      },
+      {
+        "s": "cadena3",
+        "n": "Cadena 3",
+        "t": "Cuadro de Situación",
+        "u": "https://www.cadena3.com"
+      },
+      {
+        "s": "cadena3",
+        "n": "Cadena 3",
+        "t": "Qué respondieron Sánchez, Feijóo y Abascal sobre Milei",
+        "u": "https://www.cadena3.com"
+      },
+      {
+        "s": "cadena3",
+        "n": "Cadena 3",
+        "t": "Elecciones presidenciales. Cerró la elección en España y las encuestas dan ganador al PP y Vox",
+        "u": "https://www.cadena3.com/noticia/elecciones-en-espana-2026/cerro-la-eleccion-en-espana-y-las-encuestas-dan-ganador-al-pp-y-vox_617369"
+      },
+      {
+        "s": "cadena3",
+        "n": "Cadena 3",
+        "t": "Elecciones en España. La tajante reacción de Pedro Sánchez cuando Cadena 3 le preguntó por la futura relación con Milei",
+        "u": "https://www.cadena3.com/noticia/elecciones-en-espana-2026/la-tajante-reaccion-de-pedro-sanchez-cuando-cadena-3-le-pregunto-por-la-futura-relacion-con-milei_617585"
+      },
+      {
+        "s": "cadena3",
+        "n": "Cadena 3",
+        "t": "Operativo en Córdoba. Trasladaron a 127 presos condenados de Bouwer a la cárcel de Cruz del Eje",
+        "u": "https://www.cadena3.com/noticia/sociedad/trasladaron-a-127-presos-condenados-de-bouwer-a-la-carcel-de-cruz-del-eje_617657"
+      },
+      {
+        "s": "cadena3",
+        "n": "Cadena 3",
+        "t": "Fórmula 1. Colapinto terminó 13° en el GP de Qatar tras una mala parada de Alpine: ganó Antonelli",
+        "u": "https://www.cadena3.com/noticia/qatar-2026/colapinto-termino-13-en-el-gp-de-qatar-tras-una-mala-parada-de-alpine-gano-antonelli_617649"
+      },
+      {
+        "s": "cadena3",
+        "n": "Cadena 3",
+        "t": "Operativo en Córdoba. Rescataron a una enorme lampalagua en una bicisenda de San Francisco del Chañar",
+        "u": "https://www.cadena3.com/noticia/sociedad/rescataron-a-una-enorme-lampalagua-en-una-bicisenda-de-san-francisco-del-chanar_617660"
+      },
+      {
+        "s": "cadena3",
+        "n": "Cadena 3",
+        "t": "Susto en el aire. Video: un avión aterrizó en Los Ángeles mientras un terremoto sacudía la ciudad",
+        "u": "https://www.cadena3.com/noticia/cadena-3-mundo/video-un-avion-aterrizo-en-los-angeles-mientras-un-terremoto-sacudia-la-ciudad_617569"
+      },
+      {
+        "s": "cadena3",
+        "n": "Cadena 3",
+        "t": "Elecciones en España. Por qué ganar las elecciones en España no garantiza gobernar y qué más se necesita",
+        "u": "https://www.cadena3.com/noticia/elecciones-en-espana-2026/por-que-ganar-las-elecciones-en-espana-no-garantiza-gobernar-y-que-mas-se-necesita_617677"
+      },
+      {
+        "s": "cadena3",
+        "n": "Cadena 3",
+        "t": "Torneo Clausura. El arrollador Boca busca llegar a semifinales ante un encumbrado Gimnasia en La Bombonera",
+        "u": "https://www.cadena3.com/noticia/boca-juniors/el-arrollador-boca-busca-llegar-a-semifinales-ante-un--encumbrado-gimnasia-en-la-bombonera_617631"
+      },
+      {
+        "s": "cadena3",
+        "n": "Cadena 3",
+        "t": "Una ceremonia llena de emociones. Nahuel Pennisi se casó en Tucumán y emocionó a todos con un gesto especial",
+        "u": "https://www.cadena3.com/noticia/series-cine-y-tv/nahuel-pennisi-se-caso-en-tucuman-y-emociono-a-todos-con-un-gesto-especial_617567"
+      },
+      {
+        "s": "cadena3",
+        "n": "Cadena 3",
+        "t": "Accidente trágico. Trágico accidente en Buenos Aires: dos motociclistas fallecieron tras chocar con un auto",
+        "u": "https://www.cadena3.com/noticia/sociedad/tragico-accidente-en-buenos-aires-dos-motociclistas-fallecieron-tras-chocar-con-un-auto_617676"
+      },
+      {
+        "s": "cadena3",
+        "n": "Cadena 3",
+        "t": "Revés judicial. \"No es la última palabra\": la respuesta del Gobierno al fallo adverso por Malvinas",
+        "u": "https://www.cadena3.com/noticia/politica-y-economia/no-es-la-ultima-palabra-la-respuesta-del-gobierno-al-fallo-adverso-por-malvinas_617468"
+      },
+      {
+        "s": "cadena3",
+        "n": "Cadena 3",
+        "t": "Domingo deportivo. Belgrano organizó una emotiva jornada de ciclismo adaptado en el Gigante de Alberdi",
+        "u": "https://www.cadena3.com/noticia/amamos-los-domingos/belgrano-organizo-una-emotiva-jornada-de-ciclismo-adaptado-en-el-gigante-de-alberdi_617633"
+      },
+      {
+        "s": "cadena3",
+        "n": "Cadena 3",
+        "t": "Movilidad urbana. Vuelve a subir el costo del transporte para el municipio, pero el boleto no aumentará en Córdoba",
+        "u": "https://www.cadena3.com/noticia/una-manana-para-todos/vuelve-a-subir-el-costo-del-transporte-para-el-municipio-pero-el-boleto-no-aumentara-en-cordoba_617509"
+      },
+      {
+        "s": "cadena3",
+        "n": "Cadena 3",
+        "t": "Espanto en Córdoba. Hallaron a un hombre muerto con manchas de sangre en Traslasierra: detuvieron a su hermano",
+        "u": "https://www.cadena3.com/noticia/sociedad/hallaron-a-un-hombre-muerto-con-manchas-de-sangre-en-traslasierra-detuvieron-a-su-hermano_617655"
+      },
+      {
+        "s": "cadena3",
+        "n": "Cadena 3",
+        "t": "El tiempo. Córdoba tendrá máximas de hasta 35 grados antes de la llegada de un frente frío y tormentas",
+        "u": "https://www.cadena3.com/noticia/una-manana-para-todos/cordoba-tendra-maximas-de-hasta-35-grados-antes-de-la-llegada-de-un-frente-frio-y-tormentas_617461"
+      },
+      {
+        "s": "cadena3",
+        "n": "Cadena 3",
+        "t": "Salud. Dengue en Córdoba: cuáles son las medidas de prevención y dónde vacunarse gratis",
+        "u": "https://www.cadena3.com/noticia/amamos-los-domingos/dengue-en-cordoba-cuales-son-las-medidas-de-prevencion-y-donde-vacunarse-gratis_617652"
+      },
+      {
+        "s": "cadena3",
+        "n": "Cadena 3",
+        "t": "Ficción sonora. \"Silencio oficial, voces ocultas\": escuchá el capítulo 3 de Invasión en las Sierras",
+        "u": "https://www.cadena3.com/noticia/invasion-en-las-sierras/silencio-oficial-voces-ocultas-escucha-el-capitulo-3-de-invasion-en-las-sierras_617222"
+      },
+      {
+        "s": "cadena3",
+        "n": "Cadena 3",
+        "t": "Audio. Cerró la elección en España y las encuestas dan ganador al PP y Vox",
+        "u": "https://www.cadena3.com"
+      },
+      {
+        "s": "cadena3",
+        "n": "Cadena 3",
+        "t": "Audio. Con la participación mas alta en 20 años, cierran las elecciones en España",
+        "u": "https://www.cadena3.com"
+      },
+      {
         "s": "clarin",
         "n": "Clarín",
         "t": "Dos mazazos, un respiro y el nerviosismo que se\napodera del Gobierno y el mercado",
@@ -45894,6 +46325,66 @@
         "n": "Clarín",
         "t": "Milei habló tras el desplante de Lula para la jura en Brasil y anticipó que no felicitará a Pedro Sánchez si gana en España",
         "u": "https://www.clarin.com/politica/milei-hablo-desplante-lula-jura-brasil-interes-invite_0_X1aDXkWlk3.html"
+      },
+      {
+        "s": "clarin",
+        "n": "Clarín",
+        "t": "Excarcelaron a Facundo Leal, el extitular de Arsat investigado por coimas y drogas",
+        "u": "https://www.clarin.com/politica/excarcelaron-facundo-leal-extitular-arsat-investigado-coimas-drogas_0_0ne7Ir37yx.html"
+      },
+      {
+        "s": "clarin",
+        "n": "Clarín",
+        "t": "Revelan que la esposa de Pablo Toviggino cobró el 2% de las entradas de cada partido de local de la Selección Argentina desde 2023",
+        "u": "https://www.clarin.com/politica/revelan-esposa-pablo-toviggino-cobro-2-entradas-partido-local-seleccion-argentina-2023_0_vtxvMxT7id.html"
+      },
+      {
+        "s": "clarin",
+        "n": "Clarín",
+        "t": "José Mayans apuntó contra Quirno tras el fallo en contra en el Tribunal del Mar: “Es un desastre, no entiende nada”",
+        "u": "https://www.clarin.com/politica/jose-mayans-apunto-quirno-fallo-tribunal-mar-desastre-entiende_0_x0i99Bt73i.html"
+      },
+      {
+        "s": "clarin",
+        "n": "Clarín",
+        "t": "Elecciones 2027: desde el espacio de Kicillof plantean que sin PASO solo hay dos opciones para definir un candidato",
+        "u": "https://www.clarin.com/politica/elecciones-2027-espacio-kicillof-plantean-paso-solo-opciones-definir-candidato_0_SsMDO7d8VM.html"
+      },
+      {
+        "s": "clarin",
+        "n": "Clarín",
+        "t": "Javier Milei y sus medidas, EN VIVO: el Presidente presenta su nuevo libro \"La moral como política de Estado\"",
+        "u": "https://www.clarin.com/politica/javier-milei-medidas-vivo-presidente-presenta-nuevo-libro-moral-politica-estado_0_E7rM6N21Cw.html"
+      },
+      {
+        "s": "clarin",
+        "n": "Clarín",
+        "t": "Una nueva encuesta se metió a fondo con Patricia Bullrich: ¿Cuántos votos tiene? ¿Representa al Gobierno de Milei?",
+        "u": "https://www.clarin.com/politica/nueva-encuesta-metio-fondo-patricia-bullrich-votos-representa-gobierno-milei_0_wneoSybPD1.html"
+      },
+      {
+        "s": "clarin",
+        "n": "Clarín",
+        "t": "Se calienta la pelea en la capital del PJ: aparece un rival cristinista para Magario y el Gobierno busca a su outsider matancero",
+        "u": "https://www.clarin.com/politica/calienta-pelea-capital-pj-aparece-rival-cristinista-magario-gobierno-busca-outsider-matancero_0_vfkcS62OrX.html"
+      },
+      {
+        "s": "clarin",
+        "n": "Clarín",
+        "t": "Dos mazazos, un respiro y el nerviosismo que se\napodera del Gobierno y el mercado",
+        "u": "https://www.clarin.com/politica/mazazos-respiro-nerviosismo-apodera-gobierno-mercado_0_CkfWRsb1XP.html"
+      },
+      {
+        "s": "clarin",
+        "n": "Clarín",
+        "t": "Daniel Hadad descartó ser candidato a presidente en 2027 y criticó al Gobierno por el proyecto para suspender las PASO",
+        "u": "https://www.clarin.com/politica/daniel-hadad-descarto-candidato-presidente-2027-critico-gobierno-proyecto-suspender-paso_0_OFcsIroxcH.html"
+      },
+      {
+        "s": "clarin",
+        "n": "Clarín",
+        "t": "José Luis Manzano se asocia con Daniel Hadad y compra una parte de la operación internacional de Infobae",
+        "u": "https://www.clarin.com/politica/jose-luis-manzano-asocia-daniel-hadad-compra-parte-operacion-internacional-infobae_0_DYgTGDeelo.html"
       },
       {
         "s": "cronica",
@@ -46046,6 +46537,156 @@
         "u": "https://www.cronica.com.ar/policiales/hallan-muertos-a-dos-hombres-dentro-de-un-auto-habrian-sido-asesinados-a-tiros/"
       },
       {
+        "s": "cronica",
+        "n": "Crónica",
+        "t": "¡Te están robando! Bajó un segundo al kiosco y así seis delincuentes intentaron sacarle la moto",
+        "u": "https://www.cronica.com.ar/policiales/te-estan-robando-bajo-un-segundo-al-kiosco-y-asi-seis-delincuentes-intentaron-sacarle-la-moto/"
+      },
+      {
+        "s": "cronica",
+        "n": "Crónica",
+        "t": "¡VIDEO! Agarró a píñas a una chica trans después de besarse toda la noche en el boliche",
+        "u": "https://www.cronica.com.ar/policiales/video-conocio-a-una-chica-en-el-boliche-y-se-besaron-toda-la-noche-al-salir-descubrio-que-era/"
+      },
+      {
+        "s": "cronica",
+        "n": "Crónica",
+        "t": "¡EXCLUSIVO! Delicado momento de salud de La Maciel: le extrajeron líquido del pecho y tuvieron que reanimarla",
+        "u": "https://www.cronica.com.ar/diarioshow/farandula/delicado-momento-de-salud-de-la-maciel-le-extrajeron-liquido-del-pecho-y-tuvieron-que-reanimarla/"
+      },
+      {
+        "s": "cronica",
+        "n": "Crónica",
+        "t": "Elecciones en España: cerró la votación y hay expectativas por el resultado",
+        "u": "https://www.cronica.com.ar/mundo/elecciones-en-espana-cerro-la-votacion-y-hay-expectativas-por-el-resultado/"
+      },
+      {
+        "s": "cronica",
+        "n": "Crónica",
+        "t": "\"Es una relación consentida\", sostuvo el abogado del joven que embarazó a una nena de 12 años",
+        "u": "https://www.cronica.com.ar/policiales/es-una-relacion-consentida-sostuvo-el-abogado-del-joven-que-embarazo-a-una-nena-de-12-anos/"
+      },
+      {
+        "s": "cronica",
+        "n": "Crónica",
+        "t": "Boca vs. Gimnasia La Plata, por cuartos del Torneo Clausura 2026 de la Liga Profesional: hora, formaciones y cómo verlo en vivo",
+        "u": "https://www.cronica.com.ar/depo/ligaprofesional/boca-vs-gimnasia-la-plata-por-cuartos-del-torneo-clausura-2026-de-la-liga-profesional-hora-formaciones-y-como-verlo-en-vivo/"
+      },
+      {
+        "s": "cronica",
+        "n": "Crónica",
+        "t": "Boy Olmi: \"Actuar es lo más cercano a la felicidad\"",
+        "u": "https://www.cronica.com.ar/diarioshow/entrevistas/boy-olmi-actuar-es-lo-mas-cercano-a-la-felicidad/"
+      },
+      {
+        "s": "cronica",
+        "n": "Crónica",
+        "t": "Tamara Báez reveló el sexo de su bebé y su pareja la sorprendió con una propuesta de casamiento: el video",
+        "u": "https://www.cronica.com.ar/diarioshow/farandula/tamara-baez-revelo-el-sexo-de-su-bebe-y-su-pareja-la-sorprendio-con-una-propuesta-de-casamiento-el-video/"
+      },
+      {
+        "s": "cronica",
+        "n": "Crónica",
+        "t": "Murió el joven que se prendió fuego frente a su ex novia porque ella no quiso volver con él",
+        "u": "https://www.cronica.com.ar/policiales/murio-el-joven-que-se-prendio-fuego-frente-a-su-ex-novia-porque-ella-no-quiso-volver-con-el/"
+      },
+      {
+        "s": "cronica",
+        "n": "Crónica",
+        "t": "Lo despidieron y murió horas después de un paro cardíaco",
+        "u": "https://www.cronica.com.ar/policiales/lo-despidieron-y-murio-horas-despues-de-un-paro-cardiaco/"
+      },
+      {
+        "s": "cronica",
+        "n": "Crónica",
+        "t": "Video estremecedor: lo noqueó de un golpe en el primer round y se desplomó varios segundos después",
+        "u": "https://www.cronica.com.ar/depo/polideportivo/video-estremecedor-lo-noqueo-de-un-golpe-en-el-primer-round-y-se-desplomo-varios-segundos-despues/"
+      },
+      {
+        "s": "cronica",
+        "n": "Crónica",
+        "t": "Murió una joven que estaba detenida en una comisaría: investigan qué pasó, mientras su familia denuncia un femicidio",
+        "u": "https://www.cronica.com.ar/policiales/murio-una-joven-que-estaba-detenida-en-una-comisaria-investigan-que-paso-mientras-su-familia-denuncia-un-femicidio/"
+      },
+      {
+        "s": "cronica",
+        "n": "Crónica",
+        "t": "Colapinto tuvo problemas en el GP de Qatar de Fórmula 1: puesto 13 y ganó Antonelli",
+        "u": "https://www.cronica.com.ar/depo/polideportivo/colapinto-tuvo-problemas-en-el-gp-de-qatar-de-formula-1-puesto-13-y-gano-antonelli/"
+      },
+      {
+        "s": "cronica",
+        "n": "Crónica",
+        "t": "Murió Mike Love, cantante y cofundador de \"The Beach Boys\": cuál fue la causa del deceso",
+        "u": "https://www.cronica.com.ar/mundo/murio-mike-love-cantante-y-cofundador-de-the-beach-boys/"
+      },
+      {
+        "s": "cronica",
+        "n": "Crónica",
+        "t": "Anibal Gordon: de la Triple A, el secuestro de Kelly y su detención a ser \"estrella\" de Netflix",
+        "u": "https://www.cronica.com.ar/policiales/anibal-gordon-de-la-triple-a-el-secuestro-de-kelly-y-su-detencion-a-ser-la-estrella-de-netflix/"
+      },
+      {
+        "s": "cronica",
+        "n": "Crónica",
+        "t": "¡No te pierdas Crónica TV en vivo!",
+        "u": "https://www.cronica.com.ar/cronicahd/no-te-pierdas-cronica-tv-en-vivo-8239/"
+      },
+      {
+        "s": "cronica",
+        "n": "Crónica",
+        "t": "Lo envolvió una luz y apareció a cientos de kilómetros",
+        "u": "https://www.cronica.com.ar/paranormal/lo-envolvio-una-luz-y-aparecio-a-cientos-de-kilometros/"
+      },
+      {
+        "s": "cronica",
+        "n": "Crónica",
+        "t": "Hernán Brienza anticipó qué pasaría si Milei es reelecto",
+        "u": "https://www.cronica.com.ar/politica/hernan-brienza-anticipo-que-pasaria-si-milei-es-reelecto/"
+      },
+      {
+        "s": "cronica",
+        "n": "Crónica",
+        "t": "Jubilados: cuánto cobran en diciembre con aguinaldo y bono",
+        "u": "https://www.cronica.com.ar/sociedad/jubilados-cuanto-cobran-en-diciembre-con-aguinaldo-y-bono/"
+      },
+      {
+        "s": "cronica",
+        "n": "Crónica",
+        "t": "Cabandié reveló una anécdota de Néstor días antes de morir",
+        "u": "https://www.cronica.com.ar/politica/cabandie-revelo-una-anecdota-de-nestor-dias-antes-de-morir/"
+      },
+      {
+        "s": "cronica",
+        "n": "Crónica",
+        "t": "El desesperado pedido de la mamá de la argentina desaparecida en Brasil: \"Necesito respuestas, pónganse en mi lugar\"",
+        "u": "https://www.cronica.com.ar/mundo/el-desesperado-pedido-de-la-mama-de-la-argentina-desaparecida-en-brasil-necesito-respuestas-ponganse-en-mi-lugar/"
+      },
+      {
+        "s": "cronica",
+        "n": "Crónica",
+        "t": "Los Pumas vencieron a Francia en un partidazo agónico y se metieron en la gran final del Seven de Dubái",
+        "u": "https://www.cronica.com.ar/depo/polideportivo/los-pumas-7s-vencieron-a-francia-en-un-partidazo-agonico-y-se-metieron-en-la-gran-final-del-seven-de-dubai-resumen-y-figuras/"
+      },
+      {
+        "s": "cronica",
+        "n": "Crónica",
+        "t": "Araceli González dio detalles sobre la salud de Fabián Mazzei tras su operación de columna: \"Volviste a nacer...\"",
+        "u": "https://www.cronica.com.ar/diarioshow/por-la-red/araceli-gonzalez-dio-detalles-sobre-la-salud-de-fabian-mazzei-tras-su-operacion-de-columna-volviste-a-nacer/"
+      },
+      {
+        "s": "cronica",
+        "n": "Crónica",
+        "t": "La opinión de Luis Ventura: Martín Fierro, un premio que tiene fronteras",
+        "u": "https://www.cronica.com.ar/diarioshow/farandula/la-opinion-de-luis-ventura-martin-fierro-un-premio-que-tiene-fronteras/"
+      },
+      {
+        "s": "cronica",
+        "n": "Crónica",
+        "t": "Luciana Geuna recordó a Jorge Lanata en \"PH: Podemos Hablar\" y reveló el dolor que todavía la acompaña: \"Me falta\"",
+        "u": "https://www.cronica.com.ar/diarioshow/farandula/luciana-geuna-recordo-a-jorge-lanata-en-ph-podemos-hablar-y-revelo-el-dolor-que-todavia-la-acompana-me-falta/"
+      },
+      {
         "s": "cronista",
         "n": "El Cronista Comercial",
         "t": "Educación. Cuándo terminan las clases en 2026 | El calendario oficial confirmó que las escuelas públicas cierran desde el lunes 21 de diciembre y reabren en enero de 2027 en California",
@@ -46122,6 +46763,156 @@
         "n": "El Cronista Comercial",
         "t": "Finanzas y Economía",
         "u": "https://www.cronista.com/usa/economia-y-finanzas/"
+      },
+      {
+        "s": "cronista",
+        "n": "El Cronista Comercial",
+        "t": "Medida. Por disposición del IRS, embargarán las propiedades, cuentas bancarias y todos los bienes de quienes hayan recibido una herencia cuando se cumplan estas condiciones",
+        "u": "https://www.cronista.com/usa/economia-y-finanzas/por-disposicion-del-irs-embargaran-las-propiedades-cuentas-bancarias-y-todos-los-bienes-de-quienes-hayan-recibido-una-herencia-cuando-se-cumplan-estas-condiciones/"
+      },
+      {
+        "s": "cronista",
+        "n": "El Cronista Comercial",
+        "t": "Comercio. India firmó un acuerdo para aliarse con la economía más grande de América Latina y apuntan a llegar a comerciar hasta US$20,000 millones para 2030",
+        "u": "https://www.cronista.com/usa/economia-y-finanzas/india-firmo-un-acuerdo-para-aliarse-con-la-economia-mas-grande-de-america-latina-y-apuntan-a-llegar-a-comerciar-hasta-us20000-millones-para-2030/"
+      },
+      {
+        "s": "cronista",
+        "n": "El Cronista Comercial",
+        "t": "Ayuda social. Por normativa de la SSA, suspenderán los pagos mensuales a las personas que no presenten la información actualizada para verificar su elegibilidad en el SSI",
+        "u": "https://www.cronista.com/usa/economia-y-finanzas/por-normativa-de-la-ssa-suspenderan-los-pagos-mensuales-a-las-personas-que-no-presenten-la-informacion-actualizada-para-verificar-su-elegibilidad-en-el-ssi/"
+      },
+      {
+        "s": "cronista",
+        "n": "El Cronista Comercial",
+        "t": "Administración del Seguro Social. Hay 6 pagos confirmados para diciembre | Cuándo cobra cada jubilado y pensionado de SSA según su fecha y quiénes reciben doble depósito",
+        "u": "https://www.cronista.com/usa/economia-y-finanzas/hay-6-pagos-confirmados-para-diciembre-cuando-cobra-cada-jubilado-y-pensionado-de-ssa-segun-su-fecha-y-quienes-reciben-doble-deposito/"
+      },
+      {
+        "s": "cronista",
+        "n": "El Cronista Comercial",
+        "t": "Desdolarización . Confirmado | China y la economía más grande de América Latina dejaron afuera al dólar y acordaron comerciar con sus propias monedas",
+        "u": "https://www.cronista.com/usa/economia-y-finanzas/confirmado-china-y-la-economia-mas-grande-de-america-latina-dejaron-afuera-al-dolar-y-acordaron-comerciar-con-sus-propias-monedas/"
+      },
+      {
+        "s": "cronista",
+        "n": "El Cronista Comercial",
+        "t": "Green Card. Por normativa del IRS y de USCIS, todos los titulares de la Tarjeta de Residente Permanente perderán el estatus si se declaran como “no inmigrante” en la declaración de impuestos y no lo corrigen a tiempo",
+        "u": "https://www.cronista.com/usa/inmigracion/por-normativa-del-irs-y-de-uscis-todos-los-titulares-de-la-tarjeta-de-residente-permanente-perderan-el-estatus-si-se-declaran-como-no-inmigrante-en-la-declaracion-de-impuestos-y-no-lo-corrigen-a-tiempo/"
+      },
+      {
+        "s": "cronista",
+        "n": "El Cronista Comercial",
+        "t": "Trámites migratorios. Por disposición de USCIS, los titulares de Green Card que pierdan su tarjeta en el exterior podrán solicitar un documento de embarque: quiénes pueden presentar el formulario I-131A",
+        "u": "https://www.cronista.com/usa/inmigracion/por-disposicion-de-uscis-los-titulares-de-green-card-que-pierdan-su-tarjeta-en-el-exterior-podran-solicitar-un-documento-de-embarque-quienes-pueden-presentar-el-formulario-i-131a/"
+      },
+      {
+        "s": "cronista",
+        "n": "El Cronista Comercial",
+        "t": "Trámites. USCIS lo confirma: podrán rechazar las solicitudes de ciudadanía estadounidense a quienes completen su formulario N-400 de esta manera",
+        "u": "https://www.cronista.com/usa/inmigracion/uscis-lo-confirma-podran-rechazar-las-solicitudes-de-ciudadania-estadounidense-a-quienes-completen-su-formulario-n-400-de-esta-manera/"
+      },
+      {
+        "s": "cronista",
+        "n": "El Cronista Comercial",
+        "t": "Entretenimiento. Netflix agregó una película de terror de Guillermo del Toro que dura menos de 2 horas y tiene un elenco de lujo",
+        "u": "https://www.cronista.com/usa/streaming/netflix-agrego-una-pelicula-de-terror-de-guillermo-del-toro-que-dura-menos-de-2-horas-y-tiene-un-elenco-de-lujo/"
+      },
+      {
+        "s": "cronista",
+        "n": "El Cronista Comercial",
+        "t": "Estrenos. Netflix renueva su catálogo con una nueva miniserie de suspenso que esconde un misterio inquietante: tiene 6 episodios y llega esta semana",
+        "u": "https://www.cronista.com/usa/streaming/netflix-renueva-su-catalogo-con-una-nueva-miniserie-de-suspenso-que-esconde-un-misterio-inquietante-tiene-6-episodios-y-llega-esta-semana/"
+      },
+      {
+        "s": "cronista",
+        "n": "El Cronista Comercial",
+        "t": "¿Qué ver?. Acción, amor y suspenso: las 10 series de Amazon Prime más vistas este 29 de julio",
+        "u": "https://www.cronista.com/usa/streaming/accion-amor-y-suspenso-las-10-series-de-amazon-prime-mas-vistas-este-29-de-julio/"
+      },
+      {
+        "s": "cronista",
+        "n": "El Cronista Comercial",
+        "t": "¿Qué ver?. Acción, amor y suspenso: las 10 películas de HBO más vistas este 26 de julio",
+        "u": "https://www.cronista.com/usa/streaming/accion-amor-y-suspenso-las-10-peliculas-de-hbo-mas-vistas-este-26-de-julio/"
+      },
+      {
+        "s": "cronista",
+        "n": "El Cronista Comercial",
+        "t": "Educación. Cuándo terminan las clases en 2026 | El calendario oficial confirmó que las escuelas públicas cierran desde el lunes 21 de diciembre y reabren en enero de 2027 en California",
+        "u": "https://www.cronista.com/usa/trending/cuando-terminan-las-clases-en-2026-el-calendario-oficial-confirmo-que-las-escuelas-publicas-cierran-desde-el-lunes-21-de-diciembre-y-reabren-en-enero-de-2027-en-california/"
+      },
+      {
+        "s": "cronista",
+        "n": "El Cronista Comercial",
+        "t": "Trámite. Oficial | Quienes presenten el Formulario 2555 del IRS con su declaración de impuestos no calificarán para el Crédito Tributario por Ingresos de Trabajo",
+        "u": "https://www.cronista.com/usa/economia-y-finanzas/oficial-quienes-presenten-el-formulario-2555-del-irs-con-su-declaracion-de-impuestos-no-calificaran-para-el-credito-tributario-por-ingresos-de-trabajo/"
+      },
+      {
+        "s": "cronista",
+        "n": "El Cronista Comercial",
+        "t": "Sismo. Un terremoto de magnitud 5 sacudió el sur de California sin reportes de daños importantes",
+        "u": "https://www.cronista.com/usa/trending/un-terremoto-de-magnitud-5-sacudio-el-sur-de-california-sin-reportes-de-danos-importantes/"
+      },
+      {
+        "s": "cronista",
+        "n": "El Cronista Comercial",
+        "t": "Viajes. El Departamento de Estado permite tramitar el pasaporte de forma urgente si viajas al exterior en los próximos 14 días: cuándo el plazo se amplía a 28",
+        "u": "https://www.cronista.com/usa/trending/el-departamento-de-estado-permite-tramitar-el-pasaporte-de-forma-urgente-si-viajas-al-exterior-en-los-proximos-14-dias-cuando-el-plazo-se-amplia-a-28/"
+      },
+      {
+        "s": "cronista",
+        "n": "El Cronista Comercial",
+        "t": "Programa piloto. Por disposición del Gobierno, miles de propietarios podrán cancelar el seguro hipotecario sin refinanciar la vivienda: quiénes calificarían según la FHFA",
+        "u": "https://www.cronista.com/usa/economia-y-finanzas/por-disposicion-del-gobierno-miles-de-propietarios-podran-cancelar-el-seguro-hipotecario-sin-refinanciar-la-vivienda-quienes-calificarian-segun-la-fhfa/"
+      },
+      {
+        "s": "cronista",
+        "n": "El Cronista Comercial",
+        "t": "SSA. Confirmado | El Gobierno pagará la jubilación y pensión de diciembre 2026 a los beneficiarios que hayan nacido entre el 1 y el 31 durante estos días",
+        "u": "https://www.cronista.com/usa/economia-y-finanzas/confirmado-el-gobierno-pagara-la-jubilacion-y-pension-de-diciembre-2026-a-los-beneficiarios-que-hayan-nacido-entre-el-1-y-el-31-durante-estos-dias/"
+      },
+      {
+        "s": "cronista",
+        "n": "El Cronista Comercial",
+        "t": "Trámite. Estados Unidos rechazará las visas de visitante de quienes no puedan superar la presunción de intención migratoria si no demuestran fuertes vínculos con su país",
+        "u": "https://www.cronista.com/usa/inmigracion/estados-unidos-rechazara-las-visas-de-visitante-de-quienes-no-puedan-superar-la-presuncion-de-intencion-migratoria-si-no-demuestran-fuertes-vinculos-con-su-pais/"
+      },
+      {
+        "s": "cronista",
+        "n": "El Cronista Comercial",
+        "t": "Medida. Por disposición del USCIS, podrán revocar la residencia permanente y deportar a determinados extranjeros que manejen bajo la influencia de sustancias y tengan una licencia suspendida",
+        "u": "https://www.cronista.com/usa/inmigracion/por-disposicion-del-uscis-podran-revocar-la-residencia-permanente-y-deportar-a-determinados-extranjeros-que-manejen-bajo-la-influencia-de-sustancias-y-tengan-una-licencia-suspendida/"
+      },
+      {
+        "s": "cronista",
+        "n": "El Cronista Comercial",
+        "t": "Orden. Por normativa del IRS y del Departamento de Estado, rechazarán las solicitudes de pasaporte a quienes tengan una deuda tributaria gravemente morosa que supere el límite permitido",
+        "u": "https://www.cronista.com/usa/trending/por-normativa-del-irs-y-del-departamento-de-estado-rechazaran-las-solicitudes-de-pasaporte-a-quienes-tengan-una-deuda-tributaria-gravemente-morosa-que-supere-el-limite-permitido/"
+      },
+      {
+        "s": "cronista",
+        "n": "El Cronista Comercial",
+        "t": "Fallo. Trump pierde otra batalla judicial por la ciudadanía estadounidense: otro juez bloqueó su plan para restringir la ciudadanía por nacimiento",
+        "u": "https://www.cronista.com/usa/trending/trump-pierde-otra-batalla-judicial-por-la-ciudadania-estadounidense-otro-juez-bloqueo-su-plan-para-restringir-la-ciudadania-por-nacimiento/"
+      },
+      {
+        "s": "cronista",
+        "n": "El Cronista Comercial",
+        "t": "Sanciones. Por normativa del IRS y del Departamento de Estado, rechazarán las solicitudes de pasaporte a quienes tengan una deuda tributaria gravemente morosa que supere el límite permitido",
+        "u": "https://www.cronista.com/usa/trending/por-normativa-del-irs-y-del-departamento-de-estado-rechazaran-las-solicitudes-de-pasaporte-a-quienes-tengan-una-deuda-tributaria-gravemente-morosa-que-supere-el-limite-permitido/"
+      },
+      {
+        "s": "cronista",
+        "n": "El Cronista Comercial",
+        "t": "Finanzas y Economía",
+        "u": "https://www.cronista.com/usa/economia-y-finanzas/"
+      },
+      {
+        "s": "cronista",
+        "n": "El Cronista Comercial",
+        "t": "Comercio. Confirmado | Rusia y China prácticamente dejaron de usar el dólar: más del 99% de su comercio ya se paga en rublos y yuanes",
+        "u": "https://www.cronista.com/usa/economia-y-finanzas/confirmado-rusia-y-china-practicamente-dejaron-de-usar-el-dolar-mas-del-99-de-su-comercio-ya-se-paga-en-rublos-y-yuanes/"
       },
       {
         "s": "cronista",
@@ -46346,6 +47137,156 @@
         "u": "https://www.eldestapeweb.com/perfil/jonathan-heguier"
       },
       {
+        "s": "eldestape",
+        "n": "El Destape",
+        "t": "El Destape - Sigamos Haciendo Historia",
+        "u": "https://www.eldestapeweb.com"
+      },
+      {
+        "s": "eldestape",
+        "n": "El Destape",
+        "t": "La CGT mantiene el plan de lucha contra Milei y protestará antes de las Fiestas",
+        "u": "https://www.eldestapeweb.com/politica/cgt-prepara-jornada-nacional-protesta-antes-20-diciembre-no-descarta-endurecer-plan-lucha-milei-2026112916443"
+      },
+      {
+        "s": "eldestape",
+        "n": "El Destape",
+        "t": "El fracaso técnico de Milei y el cierre de un año perdido para un modelo que agoniza",
+        "u": "https://www.eldestapeweb.com/politica/fracaso-tecnico-milei-amenaza-bullrich-cierre-ano-perdido-modelo-agoniza-202611290511"
+      },
+      {
+        "s": "eldestape",
+        "n": "El Destape",
+        "t": "Elecciones en España",
+        "u": "https://www.eldestapeweb.com/internacionales/elecciones-espana-2026-vivo-resultados-minuto-minuto-ultimas-noticias-domingo-29-noviembre-202611299012"
+      },
+      {
+        "s": "eldestape",
+        "n": "El Destape",
+        "t": "Elección en España: comenzó el escrutinio y el PP tiene ventaja",
+        "u": "https://www.eldestapeweb.com/internacionales/elecciones-espana-2026-vivo-resultados-minuto-minuto-ultimas-noticias-domingo-29-noviembre-202611299012"
+      },
+      {
+        "s": "eldestape",
+        "n": "El Destape",
+        "t": "¿Gana o pierde el peronismo con el armado de un frente electoral amplio en 2027?",
+        "u": "https://www.eldestapeweb.com/politica/gana-pierde-peronismo-armado-frente-electoral-amplio-2027-202611290511"
+      },
+      {
+        "s": "eldestape",
+        "n": "El Destape",
+        "t": "Por Fernando Cibeira",
+        "u": "https://www.eldestapeweb.com/perfil/fernando-cibeira"
+      },
+      {
+        "s": "eldestape",
+        "n": "El Destape",
+        "t": "El viceministro Daza dio la pista",
+        "u": "https://www.eldestapeweb.com/economia/economia-milei-lleva-19-meses-recesion-metodologia-jorrat-pista-viceministro-daza-202611290511"
+      },
+      {
+        "s": "eldestape",
+        "n": "El Destape",
+        "t": "La economía de Milei lleva 19 meses en recesión",
+        "u": "https://www.eldestapeweb.com/economia/economia-milei-lleva-19-meses-recesion-metodologia-jorrat-pista-viceministro-daza-202611290511"
+      },
+      {
+        "s": "eldestape",
+        "n": "El Destape",
+        "t": "Alpine le arruinó la carrera a Franco Colapinto en Qatar y terminó 13",
+        "u": "https://www.eldestapeweb.com/centroatras/motor/colapinto-sufre-gp-qatar-lenta-parada-alpine-boxes-complico-cuando-peleaba-puntos-2026112911420"
+      },
+      {
+        "s": "eldestape",
+        "n": "El Destape",
+        "t": "Los mercados y el cuento de la buena pipa",
+        "u": "https://www.eldestapeweb.com/opinion/mercados-cuento-buena-pipa-202611290511"
+      },
+      {
+        "s": "eldestape",
+        "n": "El Destape",
+        "t": "Por Claudio Scaletta",
+        "u": "https://www.eldestapeweb.com/perfil/claudio-scaletta"
+      },
+      {
+        "s": "eldestape",
+        "n": "El Destape",
+        "t": "La paradoja de la paz social en tiempos de Milei",
+        "u": "https://www.eldestapeweb.com/politica/paradoja-paz-social-tiempos-javier-milei-20261128214511"
+      },
+      {
+        "s": "eldestape",
+        "n": "El Destape",
+        "t": "Por Nicolás Lantos",
+        "u": "https://www.eldestapeweb.com/perfil/nicolas-lantos"
+      },
+      {
+        "s": "eldestape",
+        "n": "El Destape",
+        "t": "Gabriel Rabinovich, Ciudadano Ilustre de la Ciudad de Buenos Aires",
+        "u": "https://www.eldestapeweb.com/sociedad/distinguen-ciudadano-ilustre-ciudad-buenos-aires-gran-inmunologo-conicet-gabriel-rabinovich-2026112821417"
+      },
+      {
+        "s": "eldestape",
+        "n": "El Destape",
+        "t": "La recesión avanza",
+        "u": "https://www.eldestapeweb.com/economia/recesion-golpea-bolsillos-trabajadores-desnuda-dogmas-milei-caputo-20261128184724"
+      },
+      {
+        "s": "eldestape",
+        "n": "El Destape",
+        "t": "El dogmatismo del tándem Milei-Caputo y las consecuencias de una recesión permanente",
+        "u": "https://www.eldestapeweb.com/economia/recesion-golpea-bolsillos-trabajadores-desnuda-dogmas-milei-caputo-20261128184724"
+      },
+      {
+        "s": "eldestape",
+        "n": "El Destape",
+        "t": "Por Sebastián Premici",
+        "u": "https://www.eldestapeweb.com/perfil/sebastian-premici"
+      },
+      {
+        "s": "eldestape",
+        "n": "El Destape",
+        "t": "Las elecciones que definirán si España sigue la ola trumpista o la reacción democrática",
+        "u": "https://www.eldestapeweb.com/internacionales/elecciones-espana-pedro-sanchez-juega-continuidad-frente-feijoo-vox-sombra-javier-milei-202611290511"
+      },
+      {
+        "s": "eldestape",
+        "n": "El Destape",
+        "t": "Por Gabriel Santana",
+        "u": "https://www.eldestapeweb.com/perfil/gabriel-santana"
+      },
+      {
+        "s": "eldestape",
+        "n": "El Destape",
+        "t": "Mayans apuntó contra Quirno tras el fallo adverso por Malvinas: \"No entiende nada\"",
+        "u": "https://www.eldestapeweb.com/politica/mayans-apunto-quirno-reves-tribunal-mar-malvinas-no-entiende-nada-20261129122741"
+      },
+      {
+        "s": "eldestape",
+        "n": "El Destape",
+        "t": "River erró mucho, pero venció a Instituto y está en semis",
+        "u": "https://www.eldestapeweb.com/centroatras/futbol/river-erro-mucho-vencio-instituto-esta-semis-resumen-goles-20261129010"
+      },
+      {
+        "s": "eldestape",
+        "n": "El Destape",
+        "t": "Horás después del fallo adverso",
+        "u": "https://www.eldestapeweb.com/politica/gobierno-anuncio-sanciones-explotacion-petrolera-malvinas-luego-fallo-adverso-20261128175721"
+      },
+      {
+        "s": "eldestape",
+        "n": "El Destape",
+        "t": "El Gobierno anunció más sanciones por la explotacion petrolera en Malvinas",
+        "u": "https://www.eldestapeweb.com/politica/gobierno-anuncio-sanciones-explotacion-petrolera-malvinas-luego-fallo-adverso-20261128175721"
+      },
+      {
+        "s": "eldestape",
+        "n": "El Destape",
+        "t": "Seguimiento Minuto A Minuto",
+        "u": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-29-noviembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-2026112995042"
+      },
+      {
         "s": "infobae",
         "n": "Infobae",
         "t": "Resultado del Baloto y Revancha HOY: números ganadores del sábado 28 de noviembre",
@@ -46494,6 +47435,156 @@
         "n": "Infobae",
         "t": "Cómo facturar y revisar nóminas por WhatsApp: aplica desde pymes",
         "u": "https://www.infobae.com/tecno/2026/11/29/como-facturar-y-revisar-nominas-por-whatsapp-aplica-desde-pymes/"
+      },
+      {
+        "s": "infobae",
+        "n": "Infobae",
+        "t": "Renovación Popular apela proclamación de Jeanette Alonzo y pide que Rafael López Aliaga sea alcalde de Lima",
+        "u": "https://www.infobae.com/peru/2026/11/29/renovacion-popular-apela-proclamacion-de-jeanette-alonzo-y-pide-que-rafael-lopez-aliaga-sea-alcalde-de-lima/"
+      },
+      {
+        "s": "infobae",
+        "n": "Infobae",
+        "t": "San Martín vs ADA Jaén EN VIVO HOY: minuto a minuto del partido por final ida de Liga 2 2026",
+        "u": "https://www.infobae.com/peru/deportes/2026/11/29/san-martin-vs-ada-jaen-en-vivo-hoy-minuto-a-minuto-partido-final-ida-liga-2-2026-goles-resumen-resultado/"
+      },
+      {
+        "s": "infobae",
+        "n": "Infobae",
+        "t": "Argentina LNG: mañana arranca el camino de Vaca Muerta al mercado global de gas",
+        "u": "https://www.infobae.com/economia/2026/11/29/argentina-lng-manana-arranca-el-camino-de-vaca-muerta-al-mercado-global-de-gas/"
+      },
+      {
+        "s": "infobae",
+        "n": "Infobae",
+        "t": "El daño que dejó a George Russell afuera de la pelea por la victoria en el GP de Qatar y su sorprendente descargo",
+        "u": "https://www.infobae.com/deportes/2026/11/29/el-dano-que-dejo-a-george-russell-afuera-de-la-pelea-por-la-victoria-en-el-gp-de-qatar-y-su-sorprendente-descargo/"
+      },
+      {
+        "s": "infobae",
+        "n": "Infobae",
+        "t": "Tabla de posiciones de Liga Peruana de Vóley 2026-27 HOY: así van los equipos en la fecha 7 del torneo",
+        "u": "https://www.infobae.com/peru/deportes/2026/11/28/tabla-de-posiciones-liga-peruana-de-voley-2026-2027-hoy-partidos-fecha-7-alianza-lima-san-martin-universitario-regatas-lima/"
+      },
+      {
+        "s": "infobae",
+        "n": "Infobae",
+        "t": "Inundaciones en Piura: Midagri pide a la población no dañar mangueras para acelerar la evacuación del agua",
+        "u": "https://www.infobae.com/peru/2026/11/29/inundaciones-en-piura-midagri-pide-a-la-poblacion-no-danar-mangueras-para-acelerar-la-evacuacion-del-agua/"
+      },
+      {
+        "s": "infobae",
+        "n": "Infobae",
+        "t": "Escalada en Medio Oriente: los hutíes reivindicaron ataques al puerto de Yeda y Arabia Saudita bombardeó posiciones en Yemen",
+        "u": "https://www.infobae.com/america/mundo/2026/11/29/escalada-en-medio-oriente-los-huties-reivindicaron-ataques-al-puerto-de-yeda-y-arabia-saudita-bombardeo-posiciones-en-yemen/"
+      },
+      {
+        "s": "infobae",
+        "n": "Infobae",
+        "t": "Primeros sondeos tras el cierre de los colegios: el PP ganaría las elecciones generales y con Vox sumaría la mayoría absoluta",
+        "u": "https://www.infobae.com/espana/2026/11/29/primeros-sondeos-tras-el-cierre-de-los-colegios-el-pp-ganaria-las-elecciones-generales-y-con-vox-suma-la-mayoria-absoluta/"
+      },
+      {
+        "s": "infobae",
+        "n": "Infobae",
+        "t": "Quién va ganando las elecciones generales en España: así van los resultados",
+        "u": "https://www.infobae.com/espana/2026/11/29/quien-va-ganando-las-elecciones-generales-en-espana-asi-van-los-resultados/"
+      },
+      {
+        "s": "infobae",
+        "n": "Infobae",
+        "t": "Universitario 0-0 Sport Huancayo EN VIVO HOY: minuto a minuto del partido por semifinal ida de Liga 1 2026",
+        "u": "https://www.infobae.com/peru/deportes/2026/11/29/universitario-vs-sport-huancayo-en-vivo-hoy-minuto-a-minuto-partido-semifinal-ida-liga-1-2026-goles-resumen-resultado/"
+      },
+      {
+        "s": "infobae",
+        "n": "Infobae",
+        "t": "Feijóo llega a la sede nacional del PP para seguir el recuento electoral de las generales con su equipo",
+        "u": "https://www.infobae.com/espana/agencias/2026/11/29/feijoo-llega-a-la-sede-nacional-del-pp-para-seguir-el-recuento-electoral-de-las-generales-con-su-equipo/"
+      },
+      {
+        "s": "infobae",
+        "n": "Infobae",
+        "t": "EN VIVO | Porto vs. Sporting Lisboa: siga aquí uno de los clásicos del fútbol portugués con el colombiano Luis Suárez en cancha",
+        "u": "https://www.infobae.com/colombia/deportes/2026/11/29/en-vivo-porto-vs-sporting-lisboa-siga-aqui-uno-de-los-clasicos-del-futbol-portugues-con-el-colombiano-luis-suarez-en-cancha/"
+      },
+      {
+        "s": "infobae",
+        "n": "Infobae",
+        "t": "Frente Amplio denuncia en la Junta Electoral de León a Ester Muñoz por publicar una foto con una papeleta del PP",
+        "u": "https://www.infobae.com/espana/agencias/2026/11/29/frente-amplio-denuncia-en-la-junta-electoral-de-leon-a-ester-munoz-por-publicar-una-foto-con-una-papeleta-del-pp/"
+      },
+      {
+        "s": "infobae",
+        "n": "Infobae",
+        "t": "En la Comunidad Valenciana, el PP ganaría con 12 escaños, uno menos que el 23J, y Vox subiría a 6, según Sigma Dos",
+        "u": "https://www.infobae.com/espana/agencias/2026/11/29/en-la-comunidad-valenciana-el-pp-ganaria-con-12-escanos-uno-menos-que-el-23j-y-vox-subiria-a-6-segun-sigma-dos/"
+      },
+      {
+        "s": "infobae",
+        "n": "Infobae",
+        "t": "Elecciones generales en España 29-N: cierran los colegios electorales en la península y comienza el escrutinio en unos comicios con participación récord",
+        "u": "https://www.infobae.com/espana/2026/11/29/elecciones-generales-en-espana-29-n-en-directo-apertura-de-las-mesas-electorales-y-ultima-hora-de-los-candidatos/"
+      },
+      {
+        "s": "infobae",
+        "n": "Infobae",
+        "t": "El PP celebra la \"movilización masiva\" de este 29N y pronostica un \"escrutinio de infarto\"",
+        "u": "https://www.infobae.com/espana/agencias/2026/11/29/el-pp-celebra-la-movilizacion-masiva-de-este-29n-y-pronostica-un-escrutinio-de-infarto/"
+      },
+      {
+        "s": "infobae",
+        "n": "Infobae",
+        "t": "Fallece una mujer de avanzada edad tras desplomarse en un colegio electoral de València",
+        "u": "https://www.infobae.com/america/agencias/2026/11/29/fallece-una-mujer-de-avanzada-edad-tras-desplomarse-en-un-colegio-electoral-de-valencia/"
+      },
+      {
+        "s": "infobae",
+        "n": "Infobae",
+        "t": "Francesca Albanese alerta en México de la \"israelización de la democracia\"",
+        "u": "https://www.infobae.com/america/agencias/2026/11/29/francesca-albanese-alerta-en-mexico-de-la-israelizacion-de-la-democracia/"
+      },
+      {
+        "s": "infobae",
+        "n": "Infobae",
+        "t": "EN VIVO | Clima CDMX y resto de México hoy domingo 29 de noviembre: Frente frío 9 ingresa al país y la primera tormenta invernal se debilita",
+        "u": "https://www.infobae.com/mexico/2026/11/29/en-vivo-clima-cdmx-y-resto-de-mexico-hoy-domingo-29-de-noviembre-se-mantienen-condiciones-de-frio-extremo/"
+      },
+      {
+        "s": "infobae",
+        "n": "Infobae",
+        "t": "Alcaraz empata la final de la Copa Davis contra Italia",
+        "u": "https://www.infobae.com/america/agencias/2026/11/29/alcaraz-empata-la-final-de-la-copa-davis-contra-italia/"
+      },
+      {
+        "s": "infobae",
+        "n": "Infobae",
+        "t": "Andrea Kimi Antonelli rubrica el enésimo paseo de un Mercedes que fue intratable en Catar",
+        "u": "https://www.infobae.com/espana/agencias/2026/11/29/andrea-kimi-antonelli-rubrica-el-enesimo-paseo-de-un-mercedes-que-fue-intratable-en-catar/"
+      },
+      {
+        "s": "infobae",
+        "n": "Infobae",
+        "t": "1-3. El Córdoba impone su eficacia y remonta en Cádiz",
+        "u": "https://www.infobae.com/espana/agencias/2026/11/29/1-3-el-cordoba-impone-su-eficacia-y-remonta-en-cadiz/"
+      },
+      {
+        "s": "infobae",
+        "n": "Infobae",
+        "t": "Fósiles revelan que las orcas dominaron el océano mucho antes de lo pensado",
+        "u": "https://www.infobae.com/america/mundo/2026/11/29/fosiles-revelan-que-las-orcas-dominaron-el-oceano-mucho-antes-de-lo-pensado/"
+      },
+      {
+        "s": "infobae",
+        "n": "Infobae",
+        "t": "31-31. Un gol en el último segundo da un punto al Frigoríficos",
+        "u": "https://www.infobae.com/espana/agencias/2026/11/29/31-31-un-gol-en-el-ultimo-segundo-da-un-punto-al-frigorificos/"
+      },
+      {
+        "s": "infobae",
+        "n": "Infobae",
+        "t": "Tensión diplomática: Libia llamó a consultas a su embajador en Kiev por el ataque ucraniano contra buques rusos en Bengasi",
+        "u": "https://www.infobae.com/america/mundo/2026/11/29/tension-diplomatica-libia-llamo-a-consultas-a-su-embajador-en-kiev-por-el-ataque-ucraniano-contra-buques-rusos-en-bengasi/"
       },
       {
         "s": "lacapital",
@@ -46646,6 +47737,156 @@
         "u": "https://www.lacapital.com.ar/ovacion/el-ultimo-ensayo-colapinto-qatar-apenas-mejoro-las-perspectivas-clasificar-n10294643.html"
       },
       {
+        "s": "lacapital",
+        "n": "La Capital (Rosario)",
+        "t": "En vivo: Central busca el gran paso a la semifinal ante el chivo Barracas",
+        "u": "https://www.lacapital.com.ar/ovacion/en-vivo-central-busca-el-gran-paso-la-semifinal-el-chivo-barracas-n10294759.html"
+      },
+      {
+        "s": "lacapital",
+        "n": "La Capital (Rosario)",
+        "t": "Elecciones en España: cerraron los comicios y los sondeos dan ganador al PP",
+        "u": "https://www.lacapital.com.ar/elecciones-espana-cerraron-los-comicios-y-los-sondeos-dan-ganador-al-pp-n10294853.html"
+      },
+      {
+        "s": "lacapital",
+        "n": "La Capital (Rosario)",
+        "t": "Central con equipo confirmado: Almirón cambia y mete una apuesta fuerte",
+        "u": "https://www.lacapital.com.ar/ovacion/central-equipo-confirmado-almiron-cambia-y-mete-una-apuesta-fuerte-n10294798.html"
+      },
+      {
+        "s": "lacapital",
+        "n": "La Capital (Rosario)",
+        "t": "El Niño: ante el pronóstico de lluvias, Santa Fe ya limpió 270 kilómetros de canales",
+        "u": "https://www.lacapital.com.ar/la-ciudad/el-nino-el-pronostico-lluvias-santa-fe-ya-limpio-270-kilometros-canales-n10294844.html"
+      },
+      {
+        "s": "lacapital",
+        "n": "La Capital (Rosario)",
+        "t": "Una sólida carrera de Franco Colapinto en un aburrido GP de Qatar",
+        "u": "https://www.lacapital.com.ar/ovacion/una-solida-carrera-franco-colapinto-un-aburrido-gp-qatar-n10294732.html"
+      },
+      {
+        "s": "lacapital",
+        "n": "La Capital (Rosario)",
+        "t": "Tres producciones nuevas para no perderse en Netflix",
+        "u": "https://www.lacapital.com.ar/zoom/tres-producciones-nuevas-no-perderse-netflix-n10294606.html"
+      },
+      {
+        "s": "lacapital",
+        "n": "La Capital (Rosario)",
+        "t": "La compra de dólares para ahorro aumentó más de 15 % en octubre",
+        "u": "https://www.lacapital.com.ar/economia/la-compra-dolares-ahorro-aumento-mas-15-octubre-n10294749.html"
+      },
+      {
+        "s": "lacapital",
+        "n": "La Capital (Rosario)",
+        "t": "Rosario cambia el estacionamiento en 12 cuadras: desde el martes será paralelo al cordón",
+        "u": "https://www.lacapital.com.ar/la-ciudad/rosario-cambia-el-estacionamiento-12-cuadras-el-martes-sera-paralelo-al-cordon-n10294831.html"
+      },
+      {
+        "s": "lacapital",
+        "n": "La Capital (Rosario)",
+        "t": "La UNR festejó su 58 aniversario reconociendo a sus alumnos, docentes e investigadores",
+        "u": "https://www.lacapital.com.ar/la-unr-festejo-su-58-aniversario-reconociendo-sus-alumnos-docentes-e-investigadores-n10294824.html"
+      },
+      {
+        "s": "lacapital",
+        "n": "La Capital (Rosario)",
+        "t": "La ruta A012 se prepara para recibir a la cosecha gruesa",
+        "u": "https://www.lacapital.com.ar/la-region/la-ruta-a012-se-prepara-recibir-la-cosecha-gruesa-n10294816.html"
+      },
+      {
+        "s": "lacapital",
+        "n": "La Capital (Rosario)",
+        "t": "Elecciones en España: se espera una alta participación en una jornada clave",
+        "u": "https://www.lacapital.com.ar/informacion-general/elecciones-espana-se-espera-una-alta-participacion-una-jornada-clave-n10294805.html"
+      },
+      {
+        "s": "lacapital",
+        "n": "La Capital (Rosario)",
+        "t": "Casi la mitad de los autos presentan fallas en Santa Fe: cuánto cuesta repararlos",
+        "u": "https://www.lacapital.com.ar/motores/casi-la-mitad-los-autos-presentan-fallas-santa-fe-cuanto-cuesta-repararlos-n10294512.html"
+      },
+      {
+        "s": "lacapital",
+        "n": "La Capital (Rosario)",
+        "t": "De las aulas al taller: un grupo de alumnos armó un Fórmula desde cero",
+        "u": "https://www.lacapital.com.ar/motores/de-las-aulas-al-taller-un-grupo-alumnos-armo-un-formula-cero-n10294541.html"
+      },
+      {
+        "s": "lacapital",
+        "n": "La Capital (Rosario)",
+        "t": "El noroeste de Rosario se transforma: avanzan las obras de pavimento definitivo en Empalme Graneros y Ludueña",
+        "u": "https://www.lacapital.com.ar/la-ciudad/el-noroeste-rosario-se-transforma-avanzan-las-obras-pavimento-definitivo-empalme-graneros-y-luduena-n10294778.html"
+      },
+      {
+        "s": "lacapital",
+        "n": "La Capital (Rosario)",
+        "t": "Malvinas: la importancia estratégica del Ártico y el Antártico",
+        "u": "https://www.lacapital.com.ar/opinion/malvinas-la-importancia-estrategica-del-artico-y-el-antartico-n10294735.html"
+      },
+      {
+        "s": "lacapital",
+        "n": "La Capital (Rosario)",
+        "t": "En Rosario, unas 2.000 personas sacan su carné para conducir embarcaciones cada año",
+        "u": "https://www.lacapital.com.ar/la-ciudad/en-rosario-unas-2000-personas-sacan-su-carne-conducir-embarcaciones-cada-ano-n10292700.html"
+      },
+      {
+        "s": "lacapital",
+        "n": "La Capital (Rosario)",
+        "t": "Un viaje a los saltos: baches y grietas complican la circulación en la autopista Rosario-Córdoba",
+        "u": "https://www.lacapital.com.ar/la-ciudad/un-viaje-los-saltos-baches-y-grietas-complican-la-circulacion-la-autopista-rosario-cordoba-n10294001.html"
+      },
+      {
+        "s": "lacapital",
+        "n": "La Capital (Rosario)",
+        "t": "Cáritas Rosario: la maquinaria solidaria que asiste a 20 mil familias",
+        "u": "https://www.lacapital.com.ar/caritas-rosario-la-maquinaria-solidaria-que-asiste-20-mil-familias-n10294750.html"
+      },
+      {
+        "s": "lacapital",
+        "n": "La Capital (Rosario)",
+        "t": "La UNR cumple este domingo 58 años en plena transformación",
+        "u": "https://www.lacapital.com.ar/la-ciudad/la-unr-cumple-este-domingo-58-anos-plena-transformacion-n10294755.html"
+      },
+      {
+        "s": "lacapital",
+        "n": "La Capital (Rosario)",
+        "t": "El Inta convierte residuos porcinos en un insumo para la agricultura",
+        "u": "https://www.lacapital.com.ar/agro/el-inta-convierte-residuos-porcinos-un-insumo-la-agricultura-n10294160.html"
+      },
+      {
+        "s": "lacapital",
+        "n": "La Capital (Rosario)",
+        "t": "Cristian Desideri: \"Hay que crear un fondo soberano para financiar el desarrollo\"",
+        "u": "https://www.lacapital.com.ar/economia/cristian-desideri-hay-que-crear-un-fondo-soberano-financiar-el-desarrollo-n10294743.html"
+      },
+      {
+        "s": "lacapital",
+        "n": "La Capital (Rosario)",
+        "t": "El Poder Judicial de Santa Fe encara, a partir de esta semana, una nueva era",
+        "u": "https://www.lacapital.com.ar/politica/el-poder-judicial-santa-fe-encara-partir-esta-semana-una-nueva-era-n10294708.html"
+      },
+      {
+        "s": "lacapital",
+        "n": "La Capital (Rosario)",
+        "t": "En Central están concentrados, con el regreso de un futbolista después de un largo tiempo",
+        "u": "https://www.lacapital.com.ar/ovacion/en-central-estan-concentrados-el-regreso-un-futbolista-despues-un-largo-tiempo-n10294722.html"
+      },
+      {
+        "s": "lacapital",
+        "n": "La Capital (Rosario)",
+        "t": "Waterpolo: Provincial no da nada por cerrado y estiró la final de la Liga de Honor a tercer partido",
+        "u": "https://www.lacapital.com.ar/ovacion/waterpolo-provincial-no-da-nada-cerrado-y-estiro-la-final-la-liga-honor-tercer-partido-n10294758.html"
+      },
+      {
+        "s": "lacapital",
+        "n": "La Capital (Rosario)",
+        "t": "El tiempo en Rosario: el fin de semana cierra a pleno sol y con más calor",
+        "u": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-el-fin-semana-cierra-pleno-sol-y-mas-calor-n10294753.html"
+      },
+      {
         "s": "lanacion",
         "n": "La Nación",
         "t": "La regla de los 10 años que el DHS aplicaría a Kilmar Ábrego García tras su salida de Estados Unidos",
@@ -46794,6 +48035,156 @@
         "n": "La Nación",
         "t": "Cuatro hoteles de lujo que abrieron en edificios históricos recuperados",
         "u": "https://www.lanacion.com.ar/revista-lugares/cuatro-hoteles-de-lujo-que-abrieron-en-edificios-historicos-recuperados-nid29112026/"
+      },
+      {
+        "s": "lanacion",
+        "n": "La Nación",
+        "t": "Abierto de Palermo: La Zeta-Kazak venció a La Aguada por 18 a 11 y se acerca a la final",
+        "u": "https://www.lanacion.com.ar/deportes/polo/abierto-de-palermo-la-zeta-kazak-vencio-a-la-aguada-por-18-a-11-y-se-acerca-a-la-final-nid29112026/"
+      },
+      {
+        "s": "lanacion",
+        "n": "La Nación",
+        "t": "En qué canal pasan hoy Boca vs. Gimnasia por el Torneo Clausura 2026",
+        "u": "https://www.lanacion.com.ar/deportes/futbol/en-que-canal-pasan-hoy-boca-vs-gimnasia-por-el-torneo-clausura-2026-nid29112026/"
+      },
+      {
+        "s": "lanacion",
+        "n": "La Nación",
+        "t": "Confirmaron en Neuquén un caso de sarampión en un hombre de 51 años que viajó a México",
+        "u": "https://www.lanacion.com.ar/sociedad/confirmaron-en-neuquen-un-caso-de-sarampion-en-una-persona-que-viajo-a-mexico-nid29112026/"
+      },
+      {
+        "s": "lanacion",
+        "n": "La Nación",
+        "t": "Elecciones España 2026, EN VIVO: Sánchez y Feijóo disputan la presidencia y las últimas noticias del 29-N, voto a voto",
+        "u": "https://www.lanacion.com.ar/el-mundo/elecciones-espana-2026-en-vivo-sanchez-y-feijoo-disputan-la-presidencia-y-las-ultimas-noticias-del-nid29112026/"
+      },
+      {
+        "s": "lanacion",
+        "n": "La Nación",
+        "t": "Por dónde pasan Boca vs. Gimnasia y qué canal lo transmite en vivo",
+        "u": "https://www.lanacion.com.ar/deportes/futbol/por-donde-pasan-boca-vs-gimnasia-y-que-canal-lo-transmite-en-vivo-nid29112026/"
+      },
+      {
+        "s": "lanacion",
+        "n": "La Nación",
+        "t": "Los ataques hutíes revelan la vulnerabilidad militar de Arabia Saudita y ponen a prueba sus alianzas",
+        "u": "https://www.lanacion.com.ar/el-mundo/los-ataques-huties-revelan-la-vulnerabilidad-militar-de-arabia-saudita-y-ponen-a-prueba-sus-alianzas-nid29112026/"
+      },
+      {
+        "s": "lanacion",
+        "n": "La Nación",
+        "t": "Resultados en vivo de las elecciones en España: cómo van las generales para presidente 2026",
+        "u": "https://www.lanacion.com.ar/el-mundo/resultados-en-vivo-de-las-elecciones-en-espana-como-van-las-generales-para-presidente-2026-nid29112026/"
+      },
+      {
+        "s": "lanacion",
+        "n": "La Nación",
+        "t": "Rosario Central vs. Barracas Central: qué canales transmiten en vivo el partido del Torneo Clausura 2026",
+        "u": "https://www.lanacion.com.ar/deportes/futbol/rosario-central-vs-barracas-central-que-canales-transmiten-en-vivo-el-partido-del-torneo-clausura-nid29112026/"
+      },
+      {
+        "s": "lanacion",
+        "n": "La Nación",
+        "t": "Por dónde pasan Rosario Central vs. Barracas Central y qué canal lo transmite en vivo",
+        "u": "https://www.lanacion.com.ar/deportes/canchallena/por-donde-pasan-rosario-central-vs-barracas-central-y-que-canal-lo-transmite-en-vivo-nid29112026/"
+      },
+      {
+        "s": "lanacion",
+        "n": "La Nación",
+        "t": "El romántico gesto de Mauro Icardi con la China Suárez: “731 días”",
+        "u": "https://www.lanacion.com.ar/espectaculos/el-romantico-gesto-de-mauro-icardi-con-la-china-suarez-731-dias-nid29112026/"
+      },
+      {
+        "s": "lanacion",
+        "n": "La Nación",
+        "t": "Se retiró Ryduan Palermo, el hijo de Martín: “Hoy elijo otro camino y será con el mismo amor y dedicación”",
+        "u": "https://www.lanacion.com.ar/deportes/se-retiro-ryduan-palermo-el-hijo-de-martin-hoy-elijo-otro-camino-y-sera-con-el-mismo-amor-y-nid28112026/"
+      },
+      {
+        "s": "lanacion",
+        "n": "La Nación",
+        "t": "Con las PASO a punto de caer, el peronismo baraja alternativas para administrar su interna y evitar la fractura",
+        "u": "https://www.lanacion.com.ar/politica/con-las-paso-a-punto-de-caer-el-peronismo-baraja-alternativas-para-administrar-su-interna-y-evitar-nid29112026/"
+      },
+      {
+        "s": "lanacion",
+        "n": "La Nación",
+        "t": "La muerte de Mike Love, de The Beach Boys: el hombre que sostuvo el verano interminable",
+        "u": "https://www.lanacion.com.ar/espectaculos/musica/la-muerte-de-mike-love-de-the-beach-boys-el-hombre-que-sostuvo-el-verano-interminable-nid29112026/"
+      },
+      {
+        "s": "lanacion",
+        "n": "La Nación",
+        "t": "El cuestionable experimento psicológico al que una cadena de televisión expuso a millones de niños: emitieron el mismo capítulo 5 días seguidos",
+        "u": "https://www.lanacion.com.ar/lifestyle/el-cuestionable-experimento-psicologico-al-que-una-cadena-de-television-expuso-a-millones-de-ninos-nid29112026/"
+      },
+      {
+        "s": "lanacion",
+        "n": "La Nación",
+        "t": "Un adolescente conducía una 4x4, perdió el control cerca del Mercado Central y volcó: murió una chica de 15 años",
+        "u": "https://www.lanacion.com.ar/seguridad/un-adolescente-conducia-una-4x4-perdio-el-control-cerca-del-mercado-central-y-volco-murio-una-chica-nid29112026/"
+      },
+      {
+        "s": "lanacion",
+        "n": "La Nación",
+        "t": "El hispano de 22 años que fue a ayudar en la mudanza de un amigo y terminó detenido por el ICE para ser deportado",
+        "u": "https://www.lanacion.com.ar/estados-unidos/florida/el-hispano-de-22-anos-que-fue-a-ayudar-en-la-mudanza-de-un-amigo-y-termino-detenido-por-el-ice-para-nid29112026/"
+      },
+      {
+        "s": "lanacion",
+        "n": "La Nación",
+        "t": "El año de los pilotos de Mercedes se reflejó en Qatar: Antonelli ganó sin proponérselo y las desdichas abrazan a Russell",
+        "u": "https://www.lanacion.com.ar/deportes/automovilismo/el-ano-de-los-pilotos-de-mercedes-se-reflejo-en-qatar-antonelli-gano-sin-proponerselo-y-las-nid29112026/"
+      },
+      {
+        "s": "lanacion",
+        "n": "La Nación",
+        "t": "Cuándo hay que preocuparse por un mareo o un desmayo: las señales de alerta",
+        "u": "https://www.lanacion.com.ar/sociedad/cuando-hay-que-preocuparse-por-un-mareo-o-un-desmayo-las-senales-de-alerta-nid29112026/"
+      },
+      {
+        "s": "lanacion",
+        "n": "La Nación",
+        "t": "Arsenal y Manchester City empataron 2 a 2 en la Premier League: decisiones arbitrales inentendibles",
+        "u": "https://www.lanacion.com.ar/deportes/futbol/arsenal-y-manchester-city-empataron-en-la-premier-league-decisiones-arbitrales-inentendibles-nid29112026/"
+      },
+      {
+        "s": "lanacion",
+        "n": "La Nación",
+        "t": "Milei dijo a CNN que no felicitaría a Pedro Sánchez y que no le interesa ir a la asunción de Lula",
+        "u": "https://www.lanacion.com.ar/politica/milei-dijo-a-cnn-que-no-felicitaria-a-pedro-sanchez-y-que-no-le-interesa-ir-a-la-asuncion-de-lula-nid29112026/"
+      },
+      {
+        "s": "lanacion",
+        "n": "La Nación",
+        "t": "Alquileres en Manantiales: cuánto cuesta pasar el verano 2027 en una de las zonas más buscadas de Punta del Este y qué queda disponible",
+        "u": "https://www.lanacion.com.ar/propiedades/casas-y-departamentos/alquileres-en-manantiales-cuanto-cuesta-pasar-el-verano-2027-en-una-de-las-zonas-mas-buscadas-de-nid29112026/"
+      },
+      {
+        "s": "lanacion",
+        "n": "La Nación",
+        "t": "Se subieron al techo de una iglesia para robar una campana, pero la abandonaron porque era muy pesada",
+        "u": "https://www.lanacion.com.ar/seguridad/se-subieron-al-techo-de-una-iglesia-para-robar-una-campana-pero-la-abandonaron-porque-era-muy-pesada-nid29112026/"
+      },
+      {
+        "s": "lanacion",
+        "n": "La Nación",
+        "t": "Aseguran que la aerolínea española Plus Ultra despedirá a toda su planta de empleados",
+        "u": "https://www.lanacion.com.ar/el-mundo/aseguran-que-la-aerolinea-espanola-plus-ultra-despedira-a-toda-su-planta-de-empleados-nid29112026/"
+      },
+      {
+        "s": "lanacion",
+        "n": "La Nación",
+        "t": "El prompt exacto para que la inteligencia artificial te arme un plan de ahorro para las fiestas de diciembre",
+        "u": "https://www.lanacion.com.ar/tecnologia/el-prompt-exacto-para-que-la-inteligencia-artificial-te-arme-un-plan-de-ahorro-para-las-fiestas-de-nid27112026/"
+      },
+      {
+        "s": "lanacion",
+        "n": "La Nación",
+        "t": "Baja batería: cinco aplicaciones que consumen más de lo que pensás y cómo desactivarlas",
+        "u": "https://www.lanacion.com.ar/tecnologia/baja-bateria-cinco-aplicaciones-que-consumen-mas-de-lo-que-pensas-y-como-desactivarlas-nid29112026/"
       },
       {
         "s": "lavoz",
@@ -46946,6 +48337,156 @@
         "u": "https://www.lavoz.com.ar/politica/bornoroni-juez-reafirman-alianza-loredo-apuesta-seducir-milei_0_723K55aGCd.html"
       },
       {
+        "s": "lavoz",
+        "n": "La Voz del Interior",
+        "t": "Nueva investigación de la UNC. Casi la mitad de los hogares cordobeses presenta algún tipo de pobreza",
+        "u": "https://www.lavoz.com.ar/politica/mitad-hogares-cordobeses-presenta-algun-tipo-pobreza_0_rWPvxdcQ6q.html"
+      },
+      {
+        "s": "lavoz",
+        "n": "La Voz del Interior",
+        "t": "Un relevamiento inédito realizado en los 26 departamentos de la provincia identifica carencias que las mediciones tradicionales por ingresos no detectan. Los datos sobre alimentación, educación, inseguridad y gastos familiares.",
+        "u": "https://www.lavoz.com.ar/politica/mitad-hogares-cordobeses-presenta-algun-tipo-pobreza_0_rWPvxdcQ6q.html"
+      },
+      {
+        "s": "lavoz",
+        "n": "La Voz del Interior",
+        "t": "Córdoba. Ludopatía adolescente: las señales que pueden alertar a las familias y cómo pedir ayuda",
+        "u": "https://www.lavoz.com.ar/ciudadanos/ludopatia-adolescente-senales-pueden-alertar-familias-pedir-ayuda_0_6XuFq79icT.html"
+      },
+      {
+        "s": "lavoz",
+        "n": "La Voz del Interior",
+        "t": "Comicios. Las claves de una elección que definirá el futuro de España",
+        "u": "https://www.lavoz.com.ar/mundo/claves-eleccion-definira-futuro-espana_0_vfHkyw5Dsk.html"
+      },
+      {
+        "s": "lavoz",
+        "n": "La Voz del Interior",
+        "t": "Paritarias anticipadas. Llaryora diversificó estrategias con los estatales y es clave la respuesta de la UEPC",
+        "u": "https://www.lavoz.com.ar/politica/llaryora-diversifico-estrategias-estatales-clave-respuesta-uepc_0_PeyIkSkT17.html"
+      },
+      {
+        "s": "lavoz",
+        "n": "La Voz del Interior",
+        "t": "F1. Colapinto terminó 13° en Qatar: una carrera de mayor a menor y victoria de Antonelli",
+        "u": "https://www.lavoz.com.ar/deportes/puesto-largara-franco-colapinto-gp-qatar-hora-tv-ver-carrera_0_hEimMBk41C.html"
+      },
+      {
+        "s": "lavoz",
+        "n": "La Voz del Interior",
+        "t": "Higiene urbana. Anatomía del Surrbac: 750 mil dólares al mes vía convenio colectivo",
+        "u": "https://www.lavoz.com.ar/politica/surrbac-saillen-coys-passerini-cormecor-esop_0_ltagXdBGDe.html"
+      },
+      {
+        "s": "lavoz",
+        "n": "La Voz del Interior",
+        "t": "Desde 2023. Revelan que la pareja de Toviggino cobra un porcentaje de la venta de entradas de la Selección",
+        "u": "https://www.lavoz.com.ar/politica/revelan-pareja-toviggino-cobra-porcentaje-venta-entradas-seleccion_0_BkGhfo0R2s.html"
+      },
+      {
+        "s": "lavoz",
+        "n": "La Voz del Interior",
+        "t": "Panorama político. Milei sale a flote, pero no respira tranquilo",
+        "u": "https://www.lavoz.com.ar/politica/milei-sale-flote-respira-tranquilo_0_XvclwQcpQW.html"
+      },
+      {
+        "s": "lavoz",
+        "n": "La Voz del Interior",
+        "t": "Análisis. Los Pumas y un festejo indispensable para apuntalar el proceso",
+        "u": "https://www.lavoz.com.ar/deportes/pumas-festejo-indispensable-apuntalar-proceso_0_HGCp6CMa2g.html"
+      },
+      {
+        "s": "lavoz",
+        "n": "La Voz del Interior",
+        "t": "Rumbo a 2027. Lousteau trabaja en un frente anti-Milei con el kirchnerismo y otros partidos",
+        "u": "https://www.lavoz.com.ar/politica/lousteau-trabaja-frente-anti-milei-kirchnerismo-partidos_0_RSeu7YwxxC.html"
+      },
+      {
+        "s": "lavoz",
+        "n": "La Voz del Interior",
+        "t": "Duelo. Rosario Central y Barracas Central, cara a cara por un lugar en las semifinales del Clausura",
+        "u": "https://www.lavoz.com.ar/deportes/rosario-central-barracas-central-cara-cara-lugar-semifinales-clausura_0_KYZpKwAp41.html"
+      },
+      {
+        "s": "lavoz",
+        "n": "La Voz del Interior",
+        "t": "Bajo palabra. Cambios en la Capital: Passerini tendrá la última palabra",
+        "u": "https://www.lavoz.com.ar/politica/cambios-capital-passerini-ultima-palabra_0_sQuOo9Pw1i.html"
+      },
+      {
+        "s": "lavoz",
+        "n": "La Voz del Interior",
+        "t": "Fórmula 1. Mercedes dominó en Lusail, Antonelli celebró y Colapinto quedó lejos de los puntos",
+        "u": "https://www.lavoz.com.ar/deportes/mercedes-domino-lusail-antonelli-celebro-colapinto-quedo-lejos-puntos_0_iEHXDsva1Z.html"
+      },
+      {
+        "s": "lavoz",
+        "n": "La Voz del Interior",
+        "t": "Río Negro. Murió un adolescente de 15 años tras ser atropellado y hallaron a otro inconsciente",
+        "u": "https://www.lavoz.com.ar/sucesos/murio-adolescente-15-anos-atropellado-hallaron-inconsciente_0_h5Gum4ghC3.html"
+      },
+      {
+        "s": "lavoz",
+        "n": "La Voz del Interior",
+        "t": "Acá podés votarlo. Tomás Domene, candidato a Deportista de Córdoba de 2026",
+        "u": "https://www.lavoz.com.ar/deportes/tomas-domene-candidato-deportista-cordoba-2026_0_0hOcxLhxTG.html"
+      },
+      {
+        "s": "lavoz",
+        "n": "La Voz del Interior",
+        "t": "EN VIVO | Telekino: los números ganadores del sorteo 2.456 del domingo 29 de noviembre de 2026",
+        "u": "https://www.lavoz.com.ar/servicios/telekino-numeros-ganadores-sorteo-2456-domingo-29-noviembre-2026_0_hENbDeW6Fe.html"
+      },
+      {
+        "s": "lavoz",
+        "n": "La Voz del Interior",
+        "t": "Acá podés votarlo. Santiago Carreras, candidato a Deportista de Córdoba de 2026",
+        "u": "https://www.lavoz.com.ar/deportes/santiago-carreras-candidato-deportista-cordoba-2026_0_W7o7EC4b6v.html"
+      },
+      {
+        "s": "lavoz",
+        "n": "La Voz del Interior",
+        "t": "Acá podés votarlo. Fernando Alarcón, candidato a Deportista de Córdoba del año",
+        "u": "https://www.lavoz.com.ar/deportes/fernando-alarcon-candidato-deportista-cordoba-ano_0_miptt5USsh.html"
+      },
+      {
+        "s": "lavoz",
+        "n": "La Voz del Interior",
+        "t": "Elecciones en España",
+        "u": "https://www.lavoz.com.ar"
+      },
+      {
+        "s": "lavoz",
+        "n": "La Voz del Interior",
+        "t": "En vivo | Elecciones en España: terminó la votación con récord de participación y comienza el recuento",
+        "u": "https://www.lavoz.com.ar/mundo/elecciones-espana-sanchez-feijoo-disputan-gobierno-jornada-clave_0_zLyyK4wYRd.html"
+      },
+      {
+        "s": "lavoz",
+        "n": "La Voz del Interior",
+        "t": "Elecciones. Alberto Núñez Feijóo: quién es el líder del Partido Popular que busca llegar al gobierno de España",
+        "u": "https://www.lavoz.com.ar/mundo/alberto-nunez-feijoo-lider-partido-popular-busca-llegar-gobierno-espana_0_q4MtPtJHzX.html"
+      },
+      {
+        "s": "lavoz",
+        "n": "La Voz del Interior",
+        "t": "Elecciones. Pedro Sánchez, el sobreviviente de la política española que busca otro mandato",
+        "u": "https://www.lavoz.com.ar/mundo/pedro-sanchez-sobreviviente-politica-espanola-busca-mandato_0_1sZJPyGYyE.html"
+      },
+      {
+        "s": "lavoz",
+        "n": "La Voz del Interior",
+        "t": "Elecciones en España. Largavistas: centrifugación y polarización política inducida",
+        "u": "https://www.lavoz.com.ar/opinion/largavistas-centrifugacion-polarizacion-politica-inducida_0_5AMhsLDEeX.html"
+      },
+      {
+        "s": "lavoz",
+        "n": "La Voz del Interior",
+        "t": "Lo que hay que saber",
+        "u": "https://www.lavoz.com.ar"
+      },
+      {
         "s": "pagina12",
         "n": "Página/12",
         "t": "Si te he visto no me acuerdo",
@@ -46986,6 +48527,54 @@
         "n": "Página/12",
         "t": "Panorama informativo",
         "u": "https://www.pagina12.com.ar/am750/programa/panorama-informativo"
+      },
+      {
+        "s": "pagina12",
+        "n": "Página/12",
+        "t": "Cultura y Espectáculos",
+        "u": "https://www.pagina12.com.ar"
+      },
+      {
+        "s": "pagina12",
+        "n": "Página/12",
+        "t": "Elecciones en España: cerraron los comicios y una encuesta le da una ventaja al PP sobre el PSOE",
+        "u": "https://www.pagina12.com.ar/2026/11/29/elecciones-en-espana-se-disputa-la-nueva-presidencia/"
+      },
+      {
+        "s": "pagina12",
+        "n": "Página/12",
+        "t": "El ministro de Narnia",
+        "u": "https://www.pagina12.com.ar/2026/11/29/el-ministro-de-narnia/"
+      },
+      {
+        "s": "pagina12",
+        "n": "Página/12",
+        "t": "Ministro de Economía se busca (y no se encuentra)",
+        "u": "https://www.pagina12.com.ar/2026/11/29/ministro-de-economia-se-busca-y-no-se-encuentra/"
+      },
+      {
+        "s": "pagina12",
+        "n": "Página/12",
+        "t": "Estudiantes: pese a la caída, la Brujita Verón remarcó: “Hay que tomar valor de lo que se hizo”",
+        "u": "https://www.pagina12.com.ar/2026/11/29/estudiantes-pese-a-la-caida-la-brujita-veron-remarco-hay-que-tomar-valor-de-lo-que-se-hizo/"
+      },
+      {
+        "s": "pagina12",
+        "n": "Página/12",
+        "t": "Temor a un retiro masivo de dólares",
+        "u": "https://www.pagina12.com.ar/2026/11/29/temor-a-un-retiro-masivo-de-dolares/"
+      },
+      {
+        "s": "pagina12",
+        "n": "Página/12",
+        "t": "Una joven murió en una comisaría porteña y la familia denuncia un “femicidio policial”",
+        "u": "https://www.pagina12.com.ar/2026/11/29/una-joven-murio-en-una-comisaria-portena-y-la-familia-denuncia-un-femicidio-policial/"
+      },
+      {
+        "s": "pagina12",
+        "n": "Página/12",
+        "t": "Elecciones generales en España",
+        "u": "https://www.pagina12.com.ar"
       },
       {
         "s": "pagina12",
@@ -47144,6 +48733,156 @@
         "u": "https://www.perfil.com/opinion/entre-las-rifas-y-los-plazos-fijos-a1gMD9T8ElvA"
       },
       {
+        "s": "perfil",
+        "n": "Perfil",
+        "t": "Con un misterioso anuncio, Telefe reveló que Xuxa volverá a la Argentina en 2027",
+        "u": "https://www.perfil.com/entretenimiento/con-un-misterioso-anuncio-telefe-revelo-que-xuxa-volvera-a-la-argentina-en-2027-awMbL8h0tczl"
+      },
+      {
+        "s": "perfil",
+        "n": "Perfil",
+        "t": "Ucrania teme que Rusia desarrolle su propio Starlink y consiga una ventaja militar sobre Occidente",
+        "u": "https://www.perfil.com/sociedad/ucrania-teme-que-rusia-desarrolle-su-propio-starlink-y-consiga-una-ventaja-militar-sobre-occidente-awyFi0x92jhe"
+      },
+      {
+        "s": "perfil",
+        "n": "Perfil",
+        "t": "Con Milei y Trump como ejemplos, Sánchez advirtió contra el avance de la derecha antes de las elecciones",
+        "u": "https://www.perfil.com/politica/con-milei-y-trump-como-ejemplos-sanchez-advirtio-contra-el-avance-de-la-derecha-antes-de-las-elecciones-atdWY2P1FoLo"
+      },
+      {
+        "s": "perfil",
+        "n": "Perfil",
+        "t": "Pese a la baja de alumnos, un colegio porteño compra una escuela cerrada y se amplía",
+        "u": "https://www.perfil.com/sociedad/pese-a-la-baja-de-alumnos-un-colegio-porteno-compra-una-escuela-cerrada-y-se-amplia-awiWo8K9kICe"
+      },
+      {
+        "s": "perfil",
+        "n": "Perfil",
+        "t": "El Cottolengo que visitó el Papa reclama más de $700 millones al Gobierno por medicamentos e insumos impagos",
+        "u": "https://www.perfil.com/sociedad/el-cottolengo-don-orione-reclama-mas-de-700-millones-al-gobierno-por-medicamentos-e-insumos-impagos-aZygp7Q56gKU"
+      },
+      {
+        "s": "perfil",
+        "n": "Perfil",
+        "t": "Romántico video y palabras de amor: el saludo de cumpleaños de Anita Espasandín a Benjamín Vicuña",
+        "u": "https://www.perfil.com/entretenimiento/romantico-video-y-palabras-de-amor-el-saludo-de-cumpleanos-de-anita-espasandin-a-benjamin-vicuna-adQkE8k53mlX"
+      },
+      {
+        "s": "perfil",
+        "n": "Perfil",
+        "t": "Feroz cruce entre Laura Di Marco y Jorge Rial: acusaciones por la SIDE, la censura y los vínculos con el poder",
+        "u": "https://www.perfil.com/actualidad/feroz-cruce-entre-laura-di-marco-y-jorge-rial-acusaciones-por-la-side-la-censura-y-los-vinculos-con-el-poder-aijnf3I6SoZA"
+      },
+      {
+        "s": "perfil",
+        "n": "Perfil",
+        "t": "Elecciones en España: cierran los comicios y el primer sondeo proyecta una ventaja del PP y Vox",
+        "u": "https://www.perfil.com/internacional/elecciones-en-espana-cierran-los-comicios-y-el-primer-sondeo-proyecta-una-ventaja-del-pp-y-vox-a0eja9K3UmC9"
+      },
+      {
+        "s": "perfil",
+        "n": "Perfil",
+        "t": "Rosario Central choca con Barracas por el pase a las semifinales del Clausura: seguilo en vivo",
+        "u": "https://www.perfil.com/deportes/rosario-central-choca-con-barracas-por-el-pase-a-las-semifinales-del-clausura-seguilo-en-vivo-awKsx3D6xbBs"
+      },
+      {
+        "s": "perfil",
+        "n": "Perfil",
+        "t": "Entramos a la posada de Teté Coustarot en Tandil: naturaleza, parrilla a leña y vista a las montañas",
+        "u": "https://www.perfil.com/entretenimiento/entramos-a-la-posada-de-tete-coustarot-en-tandil-naturaleza-parrilla-a-lena-y-vista-a-las-montanas-aUSNJ0c31jcb"
+      },
+      {
+        "s": "perfil",
+        "n": "Perfil",
+        "t": "De Gorillaz y Bizarrap a Yung Lean y Marilina Bertoldi: todas las fotos del Primavera Sound Día 1",
+        "u": "https://www.perfil.com/entretenimiento/de-gorillaz-y-bizarrap-a-yung-lean-y-marilina-bertoldi-todas-las-fotos-del-primavera-sound-dia-1-aMurl0x6rPgT"
+      },
+      {
+        "s": "perfil",
+        "n": "Perfil",
+        "t": "El look de Juliana Awada en el casamiento de Delfina Costantini: naranja intenso, encaje blanco y clave bohemia",
+        "u": "https://www.perfil.com/entretenimiento/el-look-de-juliana-awada-en-el-casamiento-de-delfina-costantini-naranja-intenso-encaje-blanco-y-clave-bohemia-apKMi1M0Snod"
+      },
+      {
+        "s": "perfil",
+        "n": "Perfil",
+        "t": "\"Siga, siga\": la impactante foto de Driussi tras la patada que sufrió ante Instituto",
+        "u": "https://www.perfil.com/deportes/siga-siga-la-impactante-foto-de-driussi-tras-la-patada-que-sufrio-ante-instituto-a2wDi3u7rrwa"
+      },
+      {
+        "s": "perfil",
+        "n": "Perfil",
+        "t": "Una parada de más de 8 segundos: el error de Alpine que arruinó la carrera de Colapinto en Qatar",
+        "u": "https://www.perfil.com/deportes/una-parada-de-mas-de-8-segundos-el-error-de-alpine-que-arruino-la-carrera-de-colapinto-en-qatar-aXFfO6t9Tzmo"
+      },
+      {
+        "s": "perfil",
+        "n": "Perfil",
+        "t": "Ana Paula Dutil negó una reconciliación con Emanuel Ortega tras los rumores: \"Vamos a ser familia toda la vida\"",
+        "u": "https://www.perfil.com/entretenimiento/ana-paula-dutil-nego-una-reconciliacion-con-emanuel-ortega-tras-los-rumores-vamos-a-ser-familia-toda-la-vida-ar5BL9w3aNsh"
+      },
+      {
+        "s": "perfil",
+        "n": "Perfil",
+        "t": "Machado confirmó que Venezuela tendrá elecciones en 2027 y reclamó avanzar con la transición democrática",
+        "u": "https://www.perfil.com/internacional/machado-confirmo-que-venezuela-tendra-elecciones-en-2027-y-reclamo-avanzar-con-la-transicion-democratica-angr86X8yL1p"
+      },
+      {
+        "s": "perfil",
+        "n": "Perfil",
+        "t": "A pesar de la suba del dólar, el campo solo vende lo necesario y baja sus expectativas de inversiones",
+        "u": "https://www.perfil.com/economia/a-pesar-de-la-suba-del-dolar-el-campo-solo-vende-lo-necesario-y-baja-sus-expectativas-de-inversiones-afaAO4Y0HxvR"
+      },
+      {
+        "s": "perfil",
+        "n": "Perfil",
+        "t": "Manzano sigue avanzando: le compró a Daniel Hadad el 20% de Infobae en España y Perú",
+        "u": "https://www.perfil.com/politica/manzano-avanza-en-medios-compro-el-20-de-las-operaciones-de-infobae-en-espana-y-peru-aZMT00l01dJc"
+      },
+      {
+        "s": "perfil",
+        "n": "Perfil",
+        "t": "Así será el nuevo parque fotovoltaico que construirán en Santa Fe",
+        "u": "https://www.perfil.com/sociedad/asi-sera-el-nuevo-parque-fotovoltaico-que-construiran-en-santa-fe-aAz2W4n4Larn"
+      },
+      {
+        "s": "perfil",
+        "n": "Perfil",
+        "t": "Diciembre al rojo en el Congreso: el Gobierno ya trabaja en conseguir los votos para la ley Malvinas",
+        "u": "https://www.perfil.com/politica/diciembre-al-rojo-en-el-congreso-el-gobierno-ya-trabaja-en-conseguir-los-votos-para-la-ley-malvinas-aSKyU2x2Ofct"
+      },
+      {
+        "s": "perfil",
+        "n": "Perfil",
+        "t": "La esposa de Pablo Toviggino recibe el 2% de la recaudación por las entradas de la Selección argentina",
+        "u": "https://www.perfil.com/personas/la-esposa-de-pablo-toviggino-recibe-el-2-de-la-recaudacion-por-las-entradas-de-la-seleccion-argentina-ayMqt0a85ZRM"
+      },
+      {
+        "s": "perfil",
+        "n": "Perfil",
+        "t": "Presentó su nuevo álbum y cantó con Ed Sheeran: así fue el show de Paulo Londra en el Movistar Arena de Buenos Aires",
+        "u": "https://www.perfil.com/entretenimiento/presento-su-nuevo-album-y-canto-con-ed-sheeran-asi-fue-el-show-de-paulo-londra-en-el-movistar-arena-de-buenos-aires-aegtu8a1PsMd"
+      },
+      {
+        "s": "perfil",
+        "n": "Perfil",
+        "t": "Razones del fallo sobre Malvinas",
+        "u": "https://www.perfil.com/columnistas/razones-del-fallo-sobre-malvinas-ao5Cd4e7ZcnA"
+      },
+      {
+        "s": "perfil",
+        "n": "Perfil",
+        "t": "Los Pumas vencieron 34-26 a Escocia en Londres y cerraron el 2026 en el séptimo puesto",
+        "u": "https://www.perfil.com/deportes/los-pumas-vencieron-34-26-a-escocia-en-londres-y-cerraron-el-2026-con-el-septimo-puesto-aG0je8f6obD2"
+      },
+      {
+        "s": "perfil",
+        "n": "Perfil",
+        "t": "Más de 150 mil personas participaron de una nueva edición de \"La Noche de los Templos\" en Buenos Aires",
+        "u": "https://www.perfil.com/ciudad-de-buenos-aires/mas-de-150-mil-personas-participaron-de-una-nueva-edicion-de-la-noche-de-los-templos-en-buenos-aires-anRpr0f2ikbT"
+      },
+      {
         "s": "tn",
         "n": "TN (Todo Noticias)",
         "t": "Como vs Juventus en vivo por la fecha 13 de la Serie A de Italia: hora, dónde ver y formaciones",
@@ -47292,6 +49031,156 @@
         "n": "TN (Todo Noticias)",
         "t": "Los dos penales que erró River ante Instituto por los cuartos de final del Torneo Clausura",
         "u": "https://tn.com.ar/deportes/futbol/2026/11/29/los-dos-penales-que-erro-river-ante-instituto-por-los-cuartos-de-final-del-torneo-clausura/"
+      },
+      {
+        "s": "tn",
+        "n": "TN (Todo Noticias)",
+        "t": "Elecciones en España: cerraron las mesas de votación y crece la expectativa por los resultados",
+        "u": "https://tn.com.ar/internacional/2026/11/29/elecciones-en-espana-2026-en-vivo-todos-los-resultados-quien-gana-y-las-ultimas-noticias/"
+      },
+      {
+        "s": "tn",
+        "n": "TN (Todo Noticias)",
+        "t": "En vivo - Como vs. Juventus: 0 - 0, por la fecha 13 de la Serie A de Italia",
+        "u": "https://tn.com.ar/deportes/futbol/2026/11/29/como-vs-juventus-en-vivo-por-la-fecha-13-de-la-serie-a-de-italia-hora-donde-ver-y-formaciones/"
+      },
+      {
+        "s": "tn",
+        "n": "TN (Todo Noticias)",
+        "t": "En vivo - Rosario Central vs. Barracas Central: 0 - 0, por los cuartos de final de la Liga Profesional",
+        "u": "https://tn.com.ar/deportes/futbol/2026/11/29/rosario-central-vs-barracas-central-en-vivo-por-los-cuartos-de-final-de-la-liga-profesional-hora-donde-ver-y-formaciones/"
+      },
+      {
+        "s": "tn",
+        "n": "TN (Todo Noticias)",
+        "t": "En vivo - Armenio vs. Arsenal: 0 - 0, por la llave 2 de la Primera División B",
+        "u": "https://tn.com.ar/deportes/futbol/2026/11/29/armenio-vs-arsenal-en-vivo-por-la-llave-2-de-la-primera-division-b-hora-donde-ver-y-formaciones/"
+      },
+      {
+        "s": "tn",
+        "n": "TN (Todo Noticias)",
+        "t": "En vivo - Real Sociedad vs. Sevilla: 0 - 1, por la fecha 14 de La Liga de España",
+        "u": "https://tn.com.ar/deportes/futbol/2026/11/29/real-sociedad-vs-sevilla-en-vivo-por-la-fecha-14-de-la-liga-de-espana-hora-donde-ver-y-formaciones/"
+      },
+      {
+        "s": "tn",
+        "n": "TN (Todo Noticias)",
+        "t": "En vivo - Borussia Dortmund vs. Bayer Leverkusen: 1 - 1, por la fecha 11 de la Bundesliga de Alemania",
+        "u": "https://tn.com.ar/deportes/futbol/2026/11/29/borussia-dortmund-vs-bayer-leverkusen-en-vivo-por-la-fecha-11-de-la-bundesliga-de-alemania-hora-donde-ver-y-formaciones/"
+      },
+      {
+        "s": "tn",
+        "n": "TN (Todo Noticias)",
+        "t": "Camioneros vs Talleres de Escalada en vivo por la llave 1 de la Primera División B: hora, dónde ver y formaciones",
+        "u": "https://tn.com.ar/deportes/futbol/2026/11/29/camioneros-vs-talleres-de-escalada-en-vivo-por-la-llave-1-de-la-primera-division-b-hora-donde-ver-y-formaciones/"
+      },
+      {
+        "s": "tn",
+        "n": "TN (Todo Noticias)",
+        "t": "Roma le ganó a Monza 4 a 0 por la fecha 13 de la Serie A de Italia",
+        "u": "https://tn.com.ar/deportes/futbol/2026/11/29/roma-vs-monza-en-vivo-por-la-fecha-13-de-la-serie-a-de-italia-hora-donde-ver-y-formaciones/"
+      },
+      {
+        "s": "tn",
+        "n": "TN (Todo Noticias)",
+        "t": "Video: el error de los mecánicos de Alpine en la parada de boxes que complicó a Franco Colapinto en el GP de Qatar",
+        "u": "https://tn.com.ar/deportes/formula-1/2026/11/29/video-el-error-de-los-mecanicos-de-alpine-en-la-parada-de-boxes-que-complico-a-franco-colapinto-en-el-gp-de-qatar/"
+      },
+      {
+        "s": "tn",
+        "n": "TN (Todo Noticias)",
+        "t": "Franco Colapinto terminó 13° en el GP de Qatar de la Fórmula 1 y no pudo sumar puntos",
+        "u": "https://tn.com.ar/deportes/formula-1/2026/11/29/franco-colapinto-corre-en-el-gran-premio-de-qatar-de-la-formula-1-largara-en-el-puesto-14/"
+      },
+      {
+        "s": "tn",
+        "n": "TN (Todo Noticias)",
+        "t": "🔴 Dólar oficial hoy y dólar blue: a cuánto cotizan este domingo 29 de noviembre",
+        "u": "https://tn.com.ar/economia/2026/11/29/dolar-oficial-hoy-y-dolar-blue-a-cuanto-cotizan-este-domingo-29-de-noviembre/"
+      },
+      {
+        "s": "tn",
+        "n": "TN (Todo Noticias)",
+        "t": "El camino de piedras tradicional pasó de moda: la tendencia de los 90 que vuelve para el jardín en 2027",
+        "u": "https://tn.com.ar/sociedad/jardineria/2026/11/29/el-camino-de-piedras-tradicional-paso-de-moda-la-tendencia-de-los-90-que-vuelve-para-el-jardin-en-2027/"
+      },
+      {
+        "s": "tn",
+        "n": "TN (Todo Noticias)",
+        "t": "El mensaje de Alpine luego del Gran Premio de Qatar de la Fórmula 1: “No estaba destinado a ser hoy”",
+        "u": "https://tn.com.ar/deportes/formula-1/2026/11/29/el-mensaje-de-alpine-luego-del-gran-premio-de-qatar-de-la-formula-1-no-estaba-destinado-a-ser-hoy/"
+      },
+      {
+        "s": "tn",
+        "n": "TN (Todo Noticias)",
+        "t": "Alquiló un auto en sus vacaciones en Río de Janeiro, lo chocaron y le hicieron pagar el arreglo: la Justicia ordenó indemnizarlo",
+        "u": "https://tn.com.ar/policiales/2026/11/29/alquilo-un-auto-en-sus-vacaciones-en-rio-de-janeiro-lo-chocaron-y-le-hicieron-pagar-el-arreglo-la-justicia-ordeno-indemnizarlo/"
+      },
+      {
+        "s": "tn",
+        "n": "TN (Todo Noticias)",
+        "t": "Cuándo vuelve a correr Franco Colapinto luego de su actuación en el Gran Premio de Qatar de la Fórmula 1",
+        "u": "https://tn.com.ar/deportes/formula-1/2026/11/29/cuando-vuelve-a-correr-franco-colapinto-luego-de-su-actuacion-en-el-gran-premio-de-qatar-de-la-formula-1/"
+      },
+      {
+        "s": "tn",
+        "n": "TN (Todo Noticias)",
+        "t": "Villarreal le ganó a Celta 2 a 1 por la fecha 14 de La Liga de España",
+        "u": "https://tn.com.ar/deportes/futbol/2026/11/29/celta-vs-villarreal-en-vivo-por-la-fecha-14-de-la-liga-de-espana-hora-donde-ver-y-formaciones/"
+      },
+      {
+        "s": "tn",
+        "n": "TN (Todo Noticias)",
+        "t": "Arsenal empató con Manchester City 2 a 2 por la fecha 12 de la Premier League",
+        "u": "https://tn.com.ar/deportes/futbol/2026/11/29/arsenal-vs-manchester-city-en-vivo-por-la-fecha-12-de-la-premier-league-hora-donde-ver-y-formaciones/"
+      },
+      {
+        "s": "tn",
+        "n": "TN (Todo Noticias)",
+        "t": "Wanda Nara compartió una foto íntima con Martín Migueles y mostró cómo combaten el calor sin despegarse",
+        "u": "https://tn.com.ar/show/famosos/2026/11/29/wanda-nara-compartio-una-foto-intima-con-martin-migueles-y-mostro-como-combaten-el-calor-sin-despegarse/"
+      },
+      {
+        "s": "tn",
+        "n": "TN (Todo Noticias)",
+        "t": "Tottenham le ganó a Sunderland 2 a 0 por la fecha 12 de la Premier League",
+        "u": "https://tn.com.ar/deportes/futbol/2026/11/29/sunderland-vs-tottenham-en-vivo-por-la-fecha-12-de-la-premier-league-hora-donde-ver-y-formaciones/"
+      },
+      {
+        "s": "tn",
+        "n": "TN (Todo Noticias)",
+        "t": "Javier Milei cerrará el 2026 con dos viajes clave: la cumbre del Mercosur en Uruguay y el G20 en Miami",
+        "u": "https://tn.com.ar/politica/2026/11/29/javier-milei-cerrara-el-2026-con-dos-viajes-clave-la-cumbre-del-mercosur-en-uruguay-y-el-g20-en-miami/"
+      },
+      {
+        "s": "tn",
+        "n": "TN (Todo Noticias)",
+        "t": "Entre Ríos: detuvieron a un sospechoso por el crimen de los hombres que fueron encontrados muertos en un auto",
+        "u": "https://tn.com.ar/policiales/2026/11/29/entre-rios-detuvieron-a-un-sospechoso-por-el-crimen-de-los-hombres-que-fueron-encontrados-muertos-en-un-auto/"
+      },
+      {
+        "s": "tn",
+        "n": "TN (Todo Noticias)",
+        "t": "Un histórico exjugador inglés reveló su fanatismo por Riquelme: “Quiero verlo y decir que estuve al lado de él”",
+        "u": "https://tn.com.ar/deportes/futbol/2026/11/29/un-historico-exjugador-ingles-revelo-su-fanatismo-por-riquelme-quiero-verlo-y-decir-que-estuve-al-lado-de-el/"
+      },
+      {
+        "s": "tn",
+        "n": "TN (Todo Noticias)",
+        "t": "Julie Hunt, veterinaria: “Cuando un gato te sigue por la casa, puede ser porque sienta un vínculo especial con vos”",
+        "u": "https://tn.com.ar/sociedad/2026/11/29/julie-hunt-veterinaria-cuando-un-gato-te-sigue-por-la-casa-puede-ser-porque-sienta-un-vinculo-especial-con-vos/"
+      },
+      {
+        "s": "tn",
+        "n": "TN (Todo Noticias)",
+        "t": "Augsburg le ganó a Hoffenheim 4 a 0 por la fecha 11 de la Bundesliga de Alemania",
+        "u": "https://tn.com.ar/deportes/futbol/2026/11/29/hoffenheim-vs-augsburg-en-vivo-por-la-fecha-11-de-la-bundesliga-de-alemania-hora-donde-ver-y-formaciones/"
+      },
+      {
+        "s": "tn",
+        "n": "TN (Todo Noticias)",
+        "t": "Franco Colapinto apuntó al error de Alpine que lo perjudicó en el GP de Qatar: “Perdí mucho tiempo”",
+        "u": "https://tn.com.ar/videos/deportes/formula-1/2026/11/29/franco-colapinto-apunto-al-error-de-alpine-que-lo-perjudico-en-el-gp-de-qatar-perdi-mucho-tiempo/"
       }
     ],
     "2026-11-28": [
